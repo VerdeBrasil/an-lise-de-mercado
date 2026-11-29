@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T10:39:41.065Z",
-  "totalCollected": 67,
+  "updatedAt": "2026-11-29T10:43:21.443Z",
+  "totalCollected": 62,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -36,10 +36,22 @@
       "id": "gnews-global-trends",
       "name": "Global Beauty & Hair Innovation",
       "ok": true,
-      "count": 12
+      "count": 7
     }
   ],
   "items": [
+    {
+      "id": "UHVpZyBjb21wcmEgNzUlIG",
+      "title": "Puig compra 75% da Parfums de Marly e da Initio por 1,2 bilhão de euros",
+      "summary": "O grupo espanhol de beleza Puig acertou a aquisição de uma participação de 75% no grupo de perfumaria Artessence, dono das marcas Parfums de Marly e Initio Parfums Privés, por 1,2 bilhão de euros. Anunciado na sexta-feira, 27 de novembro, o acordo é resulta...",
+      "url": "https://www.brazilbeautynews.com/puig-compra-75-da-parfums-de-marly-e-da-initio,6135",
+      "publisher": "Brazil Beauty News",
+      "feedName": "Brazil Beauty News",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-28T14:23:57.000Z"
+    },
     {
       "id": "TGF0aWthIGxhbsOnYSBnZW",
       "title": "Latika lança gel para sobrancelhas com efeito laminado e fixação de 16 horas",
@@ -173,18 +185,6 @@
       "publishedAt": "2026-11-27T13:31:08.000Z"
     },
     {
-      "id": "U2xlaWdocyB0aGUgRGFtYW",
-      "title": "Sleighs the Damage",
-      "summary": "Cobertura publicada por Clube de Criação monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iQWZKUXBZb1QwM1JGVVFjV3QwdkVKMmRYLXNnQ0N2S0tFYWtENlNhaUVWNExHSnRtejdrdlJ1allwRm0wVjhPck1GcVgtRWg4OTduY3ZfVlNrTXhmZzZYY21UX1l3TkxM?oc=5",
-      "publisher": "Clube de Criação",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-27T13:29:53.000Z"
-    },
-    {
       "id": "VUUgZSBSZWlubyBVbmlkby",
       "title": "UE e Reino Unido sancionam empresas envolvidas em cartel de fragrâncias",
       "summary": "A União Europeia impôs, nesta quarta-feira (25), multas que somam 471,9 milhões de euros (R$ 3 bilhões o US$ 515 milhões) aos três maiores fabricantes mundiais de fragrâncias: os grupos suíços Firmenich e Givaudan e a americana International Flavors and Fra...",
@@ -200,7 +200,7 @@
       "id": "UG9yIGRlbnRybyBkYSByb3",
       "title": "Por dentro da rotina de cuidados capilares de Gracyanne Barbosa",
       "summary": "Cobertura publicada por Globo monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOR1B2NF9McVc3T3VPTXVFSFdtRjJha3E3bEFSTEpXVDFCeHhhNjk5WUdUcVpabkRFVS15Rk5NcGRZaG1KakdtNURaRTJPa2tkZV9GRWwwWS1nOF9YTWtiY3FwZTFURjFsQV8zT05HandHYUU3TW5rZ0dJa2U3TXZ0UUQxLUQ2ajBsOW04OXpYLUZ1Q0JEYVcxNTdFOFpNX1AzM001bjVBVnZYdktLLUh6RkduazVlRVF4SnNuQ3FGeURVUGxrWGVOYUVVT1JDaU0wckhUa2Jn0gHWAUFVX3lxTE5HUHY0X0xxVzdPdU9NdUVIV21GMmFrcTdsQVJMSldUMUJ4eGE2OTlZR1RxWlpuREVVLXlGTk1wZFlobUpqR201RFpFMk9ra2RlX0ZFbDBZLWc4X1hNa2JjcXBlMVRGMWxBXzNPTkdqd0dhRTdNbmtnR0lrZTdNdnRRRDEtRDZqMGw5bTg5elgtRnVDQkRhVzE1N0U4Wk1fUDMzTTVuNUFWdlh2S0stSHpGR25rNWVFUXhKc25DcUZ5RFVQbGtYZU5hRVVPUkNpTTBySFRrYmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ3JSaVBuV2FuSFJJZ3F6YnZHSW9nRDhHekFOSkhOQmZRT1p0WkpqS2hDVXpITkVDNm9qdGlaQjFtZkdROEpUS1dEb1kxZFlnc2pUbFFyLWhNd0NsajVsbXhZUzBBd1pwb0FpVk5NbFdHSnVBbUFzc3d0QWxwcGFqYXFKdkN4TjBuRkRyUHdNZjJDanBnS1Y5NWhTTEI0c1JBVWtpQ2d1cVBIM1lMdjVaRG1ZNFBUZkhtcE9CQ205Z2hwQ1hRcW1F0gHWAUFVX3lxTE5HUHY0X0xxVzdPdU9NdUVIV21GMmFrcTdsQVJMSldUMUJ4eGE2OTlZR1RxWlpuREVVLXlGTk1wZFlobUpqR201RFpFMk9ra2RlX0ZFbDBZLWc4X1hNa2JjcXBlMVRGMWxBXzNPTkdqd0dhRTdNbmtnR0lrZTdNdnRRRDEtRDZqMGw5bTg5elgtRnVDQkRhVzE1N0U4Wk1fUDMzTTVuNUFWdlh2S0stSHpGR25rNWVFUXhKc25DcUZ5RFVQbGtYZU5hRVVPUkNpTTBySFRrYmc?oc=5",
       "publisher": "Globo",
       "feedName": "Radar Capilar & Hair Care (BR)",
       "region": "BR",
@@ -234,27 +234,27 @@
     },
     {
       "id": "QSBBZ8OqbmNpYSBOYWNpb2",
-      "title": "A Agência Nacional de Vigilância Sanitária (Anvisa) proibiu a venda e determinou, nesta segunda-feira, o recolhimento do Shampoo em barra Anticaspa da DC Biocosméticos com indicação de uso para o público infantil. Segundo o regulamento publicado n",
+      "title": "A Agência Nacional de Vigilância Sanitária (Anvisa) determinou o recolhimento do xampu em barra anticaspa DC Biocosméticos, comercializado com indicação de uso para crianças. A decisão foi publicada nesta segunda-feira (23) no Diário Oficial da União",
       "summary": "Cobertura publicada por Instagram monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IeE9pVnY2QkRKbXprLWllYlYyNC1xSnduZjg0bjlVNWdEN1B3aWlhdVlVNWIwRzA4UVlGTEtRaDlxUzhGRjJfN2Q0TGZieGVzTEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11bDlQZmhRbXNzbi1ZZWhRcDAtYklRaUQxVWM3RXh3V1k4OG8ybXpWZW54U0tHYjNwWVdsenljT0VGb1QyMEtUbFYyOTh2bkw4b3c?oc=5",
       "publisher": "Instagram",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-11-23T15:50:10.000Z"
+    },
+    {
+      "id": "QW52aXNhIHByb8OtYmUgc2",
+      "title": "Anvisa proíbe shampoo anticaspa com indicação de uso infantil",
+      "summary": "Cobertura publicada por CNN Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmN4bVNuQXpSeXRkNGx0WXYybHdUaG8zVTg4d2dqNzd5T0MtVG9RZ3RwUnZPZldVUEw2bkI1bTBYU3VlWVNUbWdIcjhvc3BGWnlZQkEwN2kxYUhxa0M5Z0ZzVE00NXFNNTh6cVFZOHNEam9UVDFnWlFHbVUxQUl0VHVyM041R3p0bGY2YzFoc2Zua0hLalRtRFRXZXdlZw?oc=5",
+      "publisher": "CNN Brasil",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-23T20:18:01.000Z"
-    },
-    {
-      "id": "VmFuZXNzYSBCZWF1dHkgQ2",
-      "title": "Vanessa Beauty Cosméticos chega ao Mega Fashion no estande 172 com universo de cuidados capilares",
-      "summary": "Cobertura publicada por Taís Paranhos monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc0FQYUxHa0ljZDc2Ukdfb09SdHZLZk1HZUxmWC1HQWVzWTJkN1BXTk52STdaeTMxZ2NoUzlVSmZfQ0hYeDJkZjhMSXNNbDgyQVpvRklqckVvM2ctTFZyX0FBUTJiVExzS0lmTnpSNS1TN2J0YmFxRzFxazJSUU43ZHphTzA1dnpsZHFRRDhYU3M5Y0lYV2JlR1oxTQ?oc=5",
-      "publisher": "Taís Paranhos",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-23T18:56:00.000Z"
+      "publishedAt": "2026-11-23T14:20:12.000Z"
     },
     {
       "id": "UGF5b3QgcHJvbWV0ZSBjw6",
@@ -329,18 +329,6 @@
       "publishedAt": "2026-11-20T18:34:00.000Z"
     },
     {
-      "id": "U09XIGNoZWdhIGFvIEJyYX",
-      "title": "SOW chega ao Brasil: linha profissional de cuidados capilares com 85% de ativos naturais",
-      "summary": "Cobertura publicada por Gazeta da Semana monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ3JuSVhCbUdONjNiNTNrcmhTQnFteTd5NlNmcnY3VFQ2em1oS0cwMTdBeTR3Z0VadmpmMGpsYmVJc0hTR25OdTZzbGxrZzlfSVpMS0lNWllBM0VWYkxxWEZiSmdTbEFaTnV2NzhLSFRmX1JYdVFBTjl6VHhfOFphNnhiSzd0WnFKMEFacTJISkh6aHhQYkY2Q2w1V1RYYWwxZ3lHejd0RGhNb3IyaS1TeGk5dko2eUx0YnBlVmVCemJka2NrRHhuemFMdw?oc=5",
-      "publisher": "Gazeta da Semana",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-19T17:33:17.000Z"
-    },
-    {
       "id": "Q2llbnRpc3RhcyBhbGVydG",
       "title": "Cientistas alertam para ameaça de substâncias que alteram o sistema endócrino",
       "summary": "Em roupas, brinquedos ou cosméticos, as substâncias químicas que alteram o sistema endócrino estão por toda parte e representam uma \"ameaça crescente e global\" à saúde e ao meio ambiente, alerta um estudo realizado ao longo de uma década pela OMS e pela ONU...",
@@ -351,18 +339,6 @@
       "category": "Mercado & Negócios",
       "verdeBrasilNote": "Conexão: Linha Antiemborrachamento",
       "publishedAt": "2026-11-19T14:05:38.000Z"
-    },
-    {
-      "id": "SUZGIGFicmUgbGFib3JhdM",
-      "title": "IFF abre laboratório de bioprospecção em perfumaria e beleza na Mata Atlântica",
-      "summary": "A International Flavors & Fragrances (IFF) inaugurou seu primeiro Forest Lab no Legado das Águas, a maior reserva privada de Mata Atlântica do Brasil. O laboratório de bioprospecção será dedicado à pesquisa científica e à inovação nos setores de perfumaria...",
-      "url": "https://www.brazilbeautynews.com/iff-abre-laboratorio-de-bioprospeccao-em,6125",
-      "publisher": "Brazil Beauty News",
-      "feedName": "Brazil Beauty News",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-19T09:49:23.000Z"
     },
     {
       "id": "QnJhc2lsIHNpbXBsaWZpY2",
@@ -377,52 +353,40 @@
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
-      "id": "U3VhZGEgZSBKw7psaWEgU2",
-      "title": "Suada e Júlia Sette lançam collab de cuidados capilares",
-      "summary": "Cobertura publicada por Rota Cult monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVE5PZFlXdTFjZW1BdncxVERZa2RPNEpEMUxwY1R5VGFZTlRqaGdzTnAtOFpZTG1jckprcnRQNFFIM0ZJYTFEZURvVHR4OFppbXhHdzRaWFU5al9hTW40SzNOZWF6ei1vZ3o0YktkRGotWlNqVEhseW9YYmZFSzVPVmF3c3pwRkdTOGJxWHlTVTRXZw?oc=5",
-      "publisher": "Rota Cult",
-      "feedName": "Radar Capilar & Hair Care (BR)",
+      "id": "QW52aXNhIHByb8OtYmUgdm",
+      "title": "Anvisa proíbe venda de cosméticos sem registro no Brasil; saiba qual",
+      "summary": "Cobertura publicada por Primeira Página monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMDJDQ3lJZDZMYXpZU19RNnFueDJnekxBd3lWeUxLWUVOYmtfSlNyaFVrZTVKM1N5cklaeElpdTFLU3M3WDAwVnJzcmRwYlBvNWtJYW4wY2lucW1aemhLWFR6VFhUY3BBY1pnWTNnX3FsUVhOYklJLWhkTWpGbzNJVlc2Z041cjVDcXdZZ0I4VXRWLUdRYW43ZTJ4X3Zwd3RUNlZPajZ1OWE?oc=5",
+      "publisher": "Primeira Página",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-13T12:21:14.000Z"
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-11-16T08:00:00.000Z"
     },
     {
-      "id": "U3VhZGEgZSBKw7psaWEgU2",
-      "title": "Suada e Júlia Sette lançam linha de cuidados capilares para quem pratica esporte",
-      "summary": "Cobertura publicada por Terra monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZjVtMkZycDZOV1dzUUd2ekVUbjVNOVJaYmh4aXYxVWw1N0tFOHZiUnllbWV3ajh2bUZsanZKUHFNbWJITGhXVFVvakdHRXpBaENPNzA0bTVyREw4LWUzZnBYMmhIdndSX3ZHdE56RktmcXRCLXlYOFVmdERtcUFpWEFSR0pLb2p5SWV6MVJRVk9qbWJhVmF6QXFUa2hfR1dGTXBDRHFpckZFNW9WdDJKY3Vvb3YzVDBYakd4cXFaQnZzY2d5WFVEVWkxTEFYR3RCWGp3RnR2RGVvaEtKT2xKLVp4XzRTUmhleng1N0huRE5EVXNiTlN6WkZ2eUc5UEc3LUVEeHI1VVd0SE0?oc=5",
-      "publisher": "Terra",
-      "feedName": "Radar Capilar & Hair Care (BR)",
+      "id": "QW52aXNhIGJhcnJhIHZlbm",
+      "title": "Anvisa barra venda de cosméticos e saneantes comercializados on-line",
+      "summary": "Cobertura publicada por Midiamax monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllLYVY2MWRaQk5JN3VER2JFNThoRW9DS2xnZXpIMTRvSzlfdDFmdV9HRXpGX2NqVy1OT3BzcGtkbmNGUDdCUDFOY2tqaWdOekxtQ2ozV0pzQ01XQTZLU2lHRngwT3lneUh3WldabU1nYU1ZUzFFeGtwWE1tN0Y0Y3VEWEQzTE1YUUV6cXFoYzBsZ0paVTZCQUJEQm9XMmMzbU9ubGZR?oc=5",
+      "publisher": "Midiamax",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-13T08:00:00.000Z"
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-11-10T08:00:00.000Z"
     },
     {
-      "id": "VGVtdSByZWFsaXphIHByaW",
-      "title": "Temu realiza primeiro Brand Day com a marca brasileira de cuidados capilares Salon Line, reforçando apoio…",
-      "summary": "Cobertura publicada por Sala da Notícia monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM1ZmY25tQlV4QXlpMlBURWl0RkhLZ1JKOW10WkFmbm1RTTlnTlUxSkRMMlo4WFd5aC1RWlFmNkpZekNKY1NxUWtreG9wTkc0V2hlTnlQblVzVUFEZGljU2NmNnUwbjgwTlgzdnliVVRJRktIUmdpNDN6N0I4Ym9lMXVYQldtNTQxdWtpRm1Nb1RsdVVHR3VfaGZCMkdpbmlmMnViQVN0bmI4SnBudTQ5MHViUmo5WlIzeFdGbkRCRVNvSHp5Q0Z0dGFLY0h3SkVRVG5HTXZybWZ6WjZVeFJaUy0tR3RLb21ILXQzenVIeU8wOW1OMXd2bHozVXZsdkxpX3pIemthLTJZRXZhUklHVw?oc=5",
-      "publisher": "Sala da Notícia",
-      "feedName": "Radar Capilar & Hair Care (BR)",
+      "id": "QW52aXNhIGFwcmVlbmRlIG",
+      "title": "Anvisa apreende e proíbe uso de produto de limpeza, cosméticos e suplementos; veja",
+      "summary": "Cobertura publicada por InfoMoney monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUjhSdjVjVjh5X0habExkNVVSUUtLRUsyTWhXREh5ZWNTbzBJUFhrclNuaGtwTFFBbERncGYyU1hDWmVKU08tMWdROWN6RkV0Y3g2eVJYaDBLalo0NkFwWTJkZkplSnM5X2gyOHVrVHZMZjFRaWduVE9HNUtjWE10WnBUemg5SHlub1VjTWp2YU5McHc5cTNaX19pLUZfQdIBowFBVV95cUxPQkZUSkZabEFxMmJOb3RRUW0xbWpSVnZ6TDc1VFoxWXJ0UTVicDhiMWNSWU8tOEVZSHMtQ2hMdDU1RHZSTjBFemRKWGxHeUxuOFVULUVGUVliZnM5QnlOY2RJY2RMZUhSOFpub0llbDRNS1dvVV9ZejQ4cVhsejB3ZUNpVFF4MkNPZEhsN19fSmNGWmc0eldmM1M1T2k4dkhtYjlV?oc=5",
+      "publisher": "InfoMoney",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-12T20:57:07.000Z"
-    },
-    {
-      "id": "Um9zYW5hIFNhbnRvcyBjZW",
-      "title": "Rosana Santos celebra 15 anos na área da beleza e amplia atuação com foco em cuidados capilares, micropigmentação e formação profissional em São Gabriel da Palha",
-      "summary": "Cobertura publicada por es1.com.br monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXp3YzVhV0dEcVoxZW1SOVlhOVlDSTFmNUlaMGNJdHEySGpBdVFLU05qWXM5d0dXZm9LMzFSWENCZTRZUVYtYVdBUTByc0JJakt5bzBQeFFwNTY3MkR1Ni1wM3QtcjVJaEtSZ1JqNkgwSF8zejBocVZmNnhXTUZYaVRuZ1dfendXZGFRd3NGMDJaQ0Y3Q051bkpaQXlFeXN1WW42NEgtVmJlSjEyWHoxb053S0pUSlRyU3pxay1BTUtfS0RuRGFtSTdMUnY2aU43SDJhdVczLWtTZDVvQnZTckpkZ25NZFRhOVhDdQ?oc=5",
-      "publisher": "es1.com.br",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-12T08:00:00.000Z"
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-11-10T08:00:00.000Z"
     },
     {
       "id": "SW5ub3ZhdGlvbiByZXNoYX",
@@ -435,6 +399,30 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "id": "TWFzc2FnZW5zLCBlc2ZvbG",
+      "title": "Massagens, esfoliação e séruns: o que saber antes de aderir ao scalp care",
+      "summary": "Cobertura publicada por O GLOBO monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdZRUNkM2c1VzgwNnE3NWRqTmhhbkliSzY1OU5hTFZ0UHFxdFI0a283M0E2NGE4ODRUaUJxM1RoWXQzVFhKUWR0aGVRNm1FTXdMSVNndEhFSlYzb2hBOENSNzlDT2txZ3FCUTktTEd6dVNrVWxHNmpCRHJrVXp6WE5icmZ0YzBVYjlyX0ZiZll4eGg4UkI2ZEFDTUxEd181enpUVTI3a2l3QjVkNThqdExwZnRZT2g5TXFNMW5HcWxyeUXSAdIBQVVfeXFMT2VCNHdYa2ExMnFRNUhlOEVBS010NEdSMFhqemFxSVk2LXA5SUI3bVo0MHUyOHV5Vk1IWGlzdnU1aU0yUllxQjNtVmxtZFh2c3dTQ0RxZGxwS3o1M3VKaE5kS1ZUTzRPNjJDNUlTNGNSbUtWQWZyQ1M2V1B2LUc4WWRaQzdSS1hXV3JwS1NNZ2ZESXRmSDg4aGp1VWZZVF9FQlF1ZDJPWjNOSWh6dVZLUWxYbzFPZVIxeEpxcHBtazMwdlpUWVRtcjVPZlo1UDR3eDdn?oc=5",
+      "publisher": "O GLOBO",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
+      "publishedAt": "2026-11-08T08:00:00.000Z"
+    },
+    {
+      "id": "RGUgcGVyZnVtZXMgYSBjdW",
+      "title": "De perfumes a cuidados capilares: os lançamentos de beleza que valem a pena testar em novembro",
+      "summary": "Cobertura publicada por A Gazeta monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON2Izd1Z5RFZET1VjS09YaG00SExWVkJoS2dNZGIyMVFWV194OXMxcWZPUmtKbDI3MDRCUDI0cnRNM1BwdHdoOVFiRWQwNWkyLWJvRmhNRDZLeUN2TFpFZVpieEE5eXJfcUE3U05KcVE2S3c0ZDJpYXpQcS10NFg3RGFoUFpaenRUZ3A4TGdjTTdQZ2dGUXlRaExzRlFpcUFOaFhCaENZT0VjZW9fVmQ4ZlR6SXFlWWhmWUNYSTlkakJlWHNIT3ZQelh4d2xBWGM?oc=5",
+      "publisher": "A Gazeta",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-04T08:00:00.000Z"
     },
     {
       "id": "SmVubmlmZXIgTGF3cmVuY2",
@@ -461,16 +449,28 @@
       "publishedAt": "2026-10-28T07:00:00.000Z"
     },
     {
-      "id": "VGhlIEl0YWxpYW4gY29zbW",
-      "title": "The Italian cosmetics industry looks to the future from Bergamo",
-      "summary": "Cobertura publicada por Il Sole 24 ORE monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmZ0WEVRbU9rblkwVmp1S2k2WVVtaU5qR3B3a0d0UnlHNExHclk3dDN0eTNQaktSZGxQRXFmT285NDFISmlzcDdCbXRBLVZuQ3VkRkEwMjl1d2ZWX1VGeHh3dHdOY01OUTJtMEpNRDhWb0U0ZEJwbWlSYWFEdWN0X0NoSWFzRk5KNHQzcnBCMkQ?oc=5",
-      "publisher": "Il Sole 24 ORE",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-21T07:00:00.000Z"
+      "id": "UHJlZmVpdHVyYSBkZSBKb2",
+      "title": "Prefeitura de Joinville abre inscrições para capacitação sobre produção artesanal de cosméticos e perfumes",
+      "summary": "Cobertura publicada por Prefeitura de Joinville monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd2lJSTQzNjVVYXBDcmdPSmVCOXYtX3E4WW1KSDc1TnQ4NnZGdEVVYjVRMTdwTllLOWxfWGJLcW5KRy1pUTdxMnd1MW9fcm5KMk1VUmdBS0lTZ2NQWDJscWc3QTM0VXhpN2F0QmVwOHEzc0N6QXV1RjhIQzRhOUNDeHFSbUlRNEVjNmc1OU4tTXVrLVBpeDVFdDF4UFFlWTJJc0t5Z3N6cFJST0F5emhyRmtjTDNYLTc4NVNKc2cyY0R0SjVWOFMzcEVLY056UmtzS09kTWRaZ3FrUlZkY2J2MUZ3?oc=5",
+      "publisher": "Prefeitura de Joinville",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-10-28T07:00:00.000Z"
+    },
+    {
+      "id": "Q2FtcGFuaGEgYWxlcnRhIH",
+      "title": "Campanha alerta sobre uso de medicamentos e cosméticos",
+      "summary": "Cobertura publicada por Agência Minas monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmFQUkhiQkJHWTk3ZlUxWFR5ZUEyT0RQZXFudGdCa0ctZGJHVTFGZ0FFd2JyS2FySXNNdU9nZTg0bjE3eE9hOFU5S2tLdFJ4Z3RYYmhOU2I1LURGd0ptOGlhX0lQdEY4anR4QjB1bEZkdENLaHI4azZ6SmxlYUxOblF1Q0tVZnBmTTZTd1RZNGZ0R2Z2UTVPMi1TT0NDc0daVnF0T3ZB?oc=5",
+      "publisher": "Agência Minas",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-10-28T01:05:06.000Z"
     },
     {
       "id": "QmVhdXR5IHRvIEJ1c2luZX",
@@ -483,18 +483,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-10-14T07:00:00.000Z"
-    },
-    {
-      "id": "Q29zbWV0aWNzIEJ1c2luZX",
-      "title": "Cosmetics Business reveals the top 5 hair care trends of 2026 in new report",
-      "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0g3OXllTzNPdmFoOFJDOXZIVjRORjMxNTZQY1c2aHhsU1hINE52Y0d6VXdPc3pqbFpkN1BzYlNxd3RqLXNlUjRKTTJpWVVhaFlqTnZ5YzFWSnVhU0lGVnVoV1VRU0oxbGd4N2pnNnZzdTlkU2JNYWM3c0xnd1QxNG9rUTc?oc=5",
-      "publisher": "Cosmetics Business",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-07T07:00:00.000Z"
     },
     {
       "id": "QW52aXNhOiB2ZWphIGEgbG",
@@ -521,28 +509,40 @@
       "publishedAt": "2026-10-05T07:00:00.000Z"
     },
     {
-      "id": "QW52aXNhIGxpc3RhIHNldG",
-      "title": "Anvisa lista sete categorias de cosméticos que podem ser artesanais",
-      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPekxRNnZfMHdXZHIwaVI0ZEtjRUx1STl4dlE0VTJHeGs1dWFJNDYxX2hkY01YVEdua2JUdmRRVnQ2VmVUaWdVajh5ajlJZHN4MUVIRkFuZ2piTmlPNmJWa1c4aVJsb29XRWc2SUd3S3VRM3pIdHMwcS1tamRTWFRkdlgyY192dmtJNUd0WmdXZ2ZJOUd6QWlkaVNGdVlSQjBhdEtQMFh2VXVTNVE5R0RLcnZRRDIzY0VOMktRbkUtWjlxTzluTXRGbENiMW9YUVNLU0lNQU83MmE2UQ?oc=5",
-      "publisher": "Agência Brasil",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "id": "Sy1iZWF1dHk6IEJyYXNpbC",
+      "title": "K-beauty: Brasil acompanha alta global e vendas sobem 135%",
+      "summary": "Cobertura publicada por CNN Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGVXOU9yQzV2QnBlVkpZa0dOTmVNUlQ4djRURXlkSWE1cE8xT1pjVjhrYWl6WmlXdjRjMDR3QXA0MUFydFEyb3hHd3hjZjA5UC16T2pMSzdwc2V3TkpKRXlQTllUakJ3U3QtR2p1OWNOUUhZLW13bzFmaUpxQUlvYzdsTC1OaXU5TEJBYTc2cUVyZ1NEQlh5aHFSeVE5LXROR3FYc3huUnZRNFRwT1E?oc=5",
+      "publisher": "CNN Brasil",
+      "feedName": "Radar HPPC Brasil (Google News)",
       "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-10-05T07:00:00.000Z"
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-09-25T07:00:00.000Z"
     },
     {
-      "id": "QW52aXNhIHByb8OtYmUgdm",
-      "title": "Anvisa proíbe venda de cosméticos e manda recolher gel falsificado",
-      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWjlJdWI4akxBNGx1YWZnNGpOb29CUHZpZ3FhcmxPM25qYl9hN2xsZktpRDdCajVSOWNveklXRWZEdlk3ZnA5MzZKZFgtel9QQkxjMWpzS2NQNDlkcWpaZE54dFZMLTl1Nk52Z2JjTlBUZkY3elRzZlpLaHhmRWF6alRTblhNZzR2Q3g3WHgzTmtiTUMyeFhuNzA3MlZHMEdRYmQzWTVLNGJWZFNtdVRxM3prQVVpbmxWaTVDclVB?oc=5",
-      "publisher": "Agência Brasil",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "id": "QmlvIEV4dHJhdHVzIGFwcm",
+      "title": "Bio Extratus apresenta linha de cuidados capilares de Monster High",
+      "summary": "Cobertura publicada por GKPB - Geek Publicitário monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WNlB1N1hUT3A5T0t3cEZvdmFFOWJNYkswTTZ3cTRnZnFnYUVSbkQzU2RYNDhEV3U0TndYblpMdXJRSVhxYUYyYWJwZjZqWHBmUU9uaEpZS3RJRVpkemIwR3NrMA?oc=5",
+      "publisher": "GKPB - Geek Publicitário",
+      "feedName": "Radar Capilar & Hair Care (BR)",
       "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-10-02T07:00:00.000Z"
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-09-21T07:00:00.000Z"
+    },
+    {
+      "id": "ZS5sLmYuIG5vIEJyYXNpbC",
+      "title": "e.l.f. no Brasil leva cosméticos acessíveis a mercado que faturou R$ 200 bilhões",
+      "summary": "Cobertura publicada por Economic News Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelVBVXlzcWRnT1lFeHNEcUlyRzJObHl6dkltSS12OHNBTTF2QWF3bjV0UmN6R3J1bGlLZjJsNmJwVDBySUpUUjR5SC0zeU5zT0ppQXdpemtocllNRnJ5Yi1BNEYwT0JVT1NwOUR4UVlJbVFreUlzZE5fN0d4MlRQUjItTXh5aXc0ZFloYVpfMA?oc=5",
+      "publisher": "Economic News Brasil",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-09-15T07:00:00.000Z"
     }
   ]
 }
