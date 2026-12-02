@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T11:57:07.067Z",
-  "totalCollected": 59,
+  "updatedAt": "2026-12-02T11:59:27.367Z",
+  "totalCollected": 65,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -36,21 +36,129 @@
       "id": "gnews-global-trends",
       "name": "Global Beauty & Hair Innovation",
       "ok": true,
-      "count": 6
+      "count": 12
     }
   ],
   "items": [
     {
-      "id": "RHJ5T24gcHJvbW92ZSBhY2",
-      "title": "DryOn promove acessibilidade nas praias cariocas com ativações para o verão",
-      "summary": "Marca de desodorantes estará com o Praia Para Todos, do Instituto Novo Ser, e levará ações de experimentação de produtos a seis praias do Rio de Janeiro ao longo da temporada. A DryOn, marca de desodorantes da Allpharma, será apoiadora do Praia Para Todos,...",
-      "url": "https://cosmeticinnovation.com.br/dryon-promove-acessibilidade-nas-praias-cariocas-com-ativacoes-para-o-verao/",
+      "id": "SGVua2VsIGFudW5jaWEgRG",
+      "title": "Henkel anuncia Daniel Bom como General Manager para Consumer Brands Professional no Brasil",
+      "summary": "Executivo assume a liderança da operação profissional de beleza no país que conta com marcas reconhecidas globalmente, como Schwarzkopf e Senscience A Henkel anuncia a chegada de Daniel Bom como o novo General Manager para a unidade de negócios Consumer Bra...",
+      "url": "https://cosmeticinnovation.com.br/henkel-anuncia-daniel-bom-como-general-manager-para-consumer-brands-professional-no-brasil/",
       "publisher": "Cosmetic Innovation",
       "feedName": "Cosmetic Innovation",
       "region": "BR",
       "category": "Ativos, P&D & Ciência",
       "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-01T11:53:23.000Z"
+      "publishedAt": "2026-12-02T11:55:55.000Z"
+    },
+    {
+      "id": "R2FybmllciBGcnVjdGlzIG",
+      "title": "Garnier Fructis apresenta linha capilar com eletrólitos de magnésio",
+      "summary": "Electrolyte+ Moisture combina aloe e complexo hidratante em formulações desenvolvidas para proporcionar hidratação prolongada sem pesar os fios A Garnier Fructis apresenta a linha Electrolyte+ Moisture, desenvolvida para atender às necessidades de cabelos n...",
+      "url": "https://cosmeticinnovation.com.br/garnier-fructis-apresenta-linha-capilar-com-eletrolitos-de-magnesio/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-12-02T11:54:28.000Z"
+    },
+    {
+      "id": "TyBCb3RpY8OhcmlvIGxhbs",
+      "title": "O Boticário lança campanha de distribuição gratuita de Egeo Juicy Mood",
+      "summary": "Iniciativa reforça a estratégia de experimentação da marca e busca impulsionar o fluxo de consumidores nas lojas físicas durante o período natalino. O Boticário iniciou, nesta terça-feira 1 de dezembro de 2026, uma campanha nacional de experimentação do Ege...",
+      "url": "https://cosmeticinnovation.com.br/o-boticario-lanca-campanha-de-distribuicao-gratuita-de-egeo-juicy-mood/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Tendências & Conteúdo",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-02T11:47:31.000Z"
+    },
+    {
+      "id": "RG9sY2UmR2FiYmFuYSBCZW",
+      "title": "Dolce&Gabbana Beauty amplia o universo L’Imperatrice com a chegada de L’Imperatrice Royale",
+      "summary": "Com duas interpretações florais frutadas, a marca revisita uma de suas fragrâncias mais reconhecidas e apresenta um novo capítulo da coleção no Brasil. A Dolce&Gabbana Beauty amplia seu portfólio de fragrâncias com a chegada de L’Imperatrice Royale Eau de T...",
+      "url": "https://cosmeticinnovation.com.br/dolcegabbana-beauty-amplia-o-universo-limperatrice-com-a-chegada-de-limperatrice-royale/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-01T20:20:31.000Z"
+    },
+    {
+      "id": "UHJvaGFsbCBsYW7Dp2EgaG",
+      "title": "Prohall lança hair splash infantil inspirado na Turma da Boiadeirinha",
+      "summary": "Produto para crianças perfuma sem ressecar os fios e aposta em ativos hidratantes, fragrância delicada e personagens ligados ao universo da personagem A Prohall Professional lança o Jardim da Boiadeirinha, hair splash infantil desenvolvido e inspirado no un...",
+      "url": "https://cosmeticinnovation.com.br/prohall-lanca-hair-splash-infantil-inspirado-na-turma-da-boiadeirinha/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-12-01T20:17:58.000Z"
+    },
+    {
+      "id": "TcK3QcK3QyBDb3NtZXRpY3",
+      "title": "M·A·C Cosmetics reinventa os tons neutros em edição limitada",
+      "summary": "Com novas tonalidades de produtos icônicos e kits presenteáveis, a coleção celebra a sofisticação de uma maquiagem descomplicada O verdadeiro luxo está na facilidade de criar uma maquiagem que funciona para você. Com essa premissa, a M·A·C Cosmetics apresen...",
+      "url": "https://cosmeticinnovation.com.br/m%c2%b7a%c2%b7c-cosmetics-reinventa-os-tons-neutros-em-edicao-limitada/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-01T19:57:24.000Z"
+    },
+    {
+      "id": "SVNESU5ERU8gRXh0cmVtZS",
+      "title": "ISDINDEO Extreme chega ao Brasil e redefine a categoria de desodorantes",
+      "summary": "Inovação, ciência e sensorialidade se unem em uma nova linha que oferece proteção eficaz contra o suor e o odor, enquanto cuida da pele ISDIN, marca de Barcelona referência em dermocosméticos, apresenta ISDINDEO, desodorante dermocosmético sem álcool, desen...",
+      "url": "https://cosmeticinnovation.com.br/isdindeo-extreme-chega-ao-brasil-e-redefine-a-categoria-de-desodorantes/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-01T19:52:35.000Z"
+    },
+    {
+      "id": "UXVlbSBEaXNzZSwgQmVyZW",
+      "title": "Quem Disse, Berenice? apresenta coleção 2 Moods com acabamentos matte e glossy",
+      "summary": "O lançamento reúne paleta de nove cores com novo shape proprietário, stick multifuncional e gloss com chaveiro que se transforma em acessório, explorando diferentes combinações de cores, texturas e acabamentos em uma linha que também chega como opção para p...",
+      "url": "https://cosmeticinnovation.com.br/quem-disse-berenice-apresenta-colecao-2-moods-com-acabamentos-matte-e-glossy/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-01T19:40:13.000Z"
+    },
+    {
+      "id": "TGlicmVzc2UgbGV2YSBleH",
+      "title": "Libresse leva experiência itinerante de autocuidado a quatro cidades brasileiras",
+      "summary": "Com massagens gratuitas, distribuição de sorvetes e espaços de descanso, iniciativa reforça a estratégia de marketing de experiência da marca para o verão 2026/2027. A Libresse, marca de cuidados femininos do grupo Essity, anuncia uma nova edição do Oásis L...",
+      "url": "https://cosmeticinnovation.com.br/libresse-leva-experiencia-itinerante-de-autocuidado-a-quatro-cidades-brasileiras/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-01T19:08:59.000Z"
+    },
+    {
+      "id": "R29sZCBTcGVsbCBhbXBsaW",
+      "title": "Gold Spell amplia linha Vibratons com máscaras pigmentantes",
+      "summary": "Após o sucesso do lançamento dos tons Cacau e Jabuticaba, marca apresenta cinco novas cores e amplia possibilidades de personalização para os cabelos A Gold Spell, marca do Grupo brasileiro para tratamentos capilares – Grupo Goold, anuncia a expansão da lin...",
+      "url": "https://cosmeticinnovation.com.br/gold-spell-amplia-linha-vibratons-com-sete-mascaras-pigmentantes/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Ativos Naturais & Biodiversidade",
+      "publishedAt": "2026-12-01T19:05:46.000Z"
     },
     {
       "id": "S2xhc23EkyBHcm91cCB0cm",
@@ -101,30 +209,6 @@
       "publishedAt": "2026-11-30T22:43:00.000Z"
     },
     {
-      "id": "Q2xhcmlhbnQgYW51bmNpYS",
-      "title": "Clariant anuncia aquisição da Ashland por US$ 4,7 bilhões",
-      "summary": "Movimento estratégico amplia a presença global da companhia no mercado de especialidades químicas e fortalece seu portfólio de ingredientes, aditivos e tecnologias de formulação para diferentes segmentos industriais A indústria global de especialidades quím...",
-      "url": "https://cosmeticinnovation.com.br/clariant-anuncia-aquisicao-da-ashland-por-us-47-bilhoes/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Conexão: Linha Antiemborrachamento",
-      "publishedAt": "2026-11-30T20:19:36.000Z"
-    },
-    {
-      "id": "UHJvdGVnaWRvOiBNb2RpZm",
-      "title": "Protegido: Modificadores reológicos naturais para a próxima geração de cuidados pessoais",
-      "summary": "Não há resumo por ser um post protegido. O post Protegido: Modificadores reológicos naturais para a próxima geração de cuidados pessoais apareceu primeiro em Cosmetic Innovation .",
-      "url": "https://cosmeticinnovation.com.br/modificadores-reologicos-naturais-para-a-proxima-geracao-de-cuidados-pessoais/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T20:14:44.000Z"
-    },
-    {
       "id": "TyBDaGFtYWRvIGRhIENyb2",
       "title": "O Chamado da Croisette: Por que a indústria de fragrâncias corre para Cannes?",
       "summary": "De 27 de setembro a 1º de outubro, a TFWA World Exhibition & Conference 2026 reuniu 482 expositores, entre eles importantes nomes do setor de travel retail, e um número recorde de 8.011 visitantes de 185 países. Mas esses números contam apenas parte da hist...",
@@ -137,88 +221,16 @@
       "publishedAt": "2026-11-30T19:59:00.000Z"
     },
     {
-      "id": "U2hpc2VpZG8gQXByZXNlbn",
-      "title": "Shiseido Apresenta Color + Glow Enhancer, pó multifuncional que une cor e luminosidade",
-      "summary": "Com textura ultrafina e acabamento de efeito líquido, novidade permite criar diferentes efeitos no rosto e nos olhos. A SHISEIDO apresenta Color + Glow Enhancer, um produto multifuncional que reinventa a maquiagem em pó. Com textura ultrafina, o produto se...",
-      "url": "https://cosmeticinnovation.com.br/shiseido-apresenta-color-glow-enhancer-po-multifuncional-que-une-cor-e-luminosidade/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
+      "id": "UHJvaGFsbCBhbXBsaWEgbG",
+      "title": "Prohall amplia linha Absolut e aposta em rotina completa de cuidados capilares",
+      "summary": "Cobertura publicada por Gazeta da Semana monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYU1sUzVZSlJscVNmVDVyQUp3eWJLNTdwNjlZM2h4cVk4bTVFQ0NzM0FPT19CcXBRWmtCcU1fZjBadlhFaXRpNHpXajFWS1N4SUE1SzFsbXZrQnQ2ZTk2dWpQNHJnM3R1RlkzdWZqMzRhNFhVdGItbW9qaWJOZk52THVrLTFDWjVvY0hiSXVHNWhocFBGdE1WRmNxWmNYOGlFbFpvS0UyeWtuaFBhSnFqd0o4MTNwTXM4eGdrTEhYbmlmS0RMZGc?oc=5",
+      "publisher": "Gazeta da Semana",
+      "feedName": "Radar Capilar & Hair Care (BR)",
       "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T19:44:24.000Z"
-    },
-    {
-      "id": "TGlmZSBieSBWaXZhcmEgZX",
-      "title": "Life by Vivara expande portfólio de perfumaria com linha de body splashes",
-      "summary": "Coleção apresenta quatro fragrâncias que exploram diferentes combinações olfativas e reforçam a atuação da marca no segmento de beleza e bem-estar A Life by Vivara apresenta uma nova linha de body splashes, composta por quatro fragrâncias: Luz, Instante, Fo...",
-      "url": "https://cosmeticinnovation.com.br/life-by-vivara-expande-portfolio-de-perfumaria-com-linha-de-body-splashes/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T19:42:55.000Z"
-    },
-    {
-      "id": "VG9tIEZvcmQgQmVhdXR5IG",
-      "title": "Tom Ford Beauty lança fragrância Ombré Leather Reserve",
-      "summary": "O novo Ombré Leather Reserve é uma fragrância amadeirada e de couro que captura o espírito amplo e selvagem do Oeste Americano. O aroma intenso das agulhas aromáticas de zimbro verde-prateado brilha sobre a vasta paisagem montanhosa do terreno elevado do de...",
-      "url": "https://cosmeticinnovation.com.br/tom-ford-beauty-lanca-fragrancia-ombre-leather-reserve/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T19:36:30.000Z"
-    },
-    {
-      "id": "WWFtw6EgcGF0cm9jaW5hIG",
-      "title": "Yamá patrocina desafio que reunirá 300 barbeiros no Rio de Janeiro",
-      "summary": "O Desafio do Maior Reflexo do Mundo acontece durante o Rio Parada Funk com o objetivo de registrar a iniciativa no Livro dos Recordes. Trezentos barbeiros, um mesmo movimento e um objetivo em comum: entrar para o Livro dos Recordes. Essa é a proposta da Bat...",
-      "url": "https://cosmeticinnovation.com.br/yama-patrocina-desafio-que-reunira-300-barbeiros-no-rio-de-janeiro/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T19:14:54.000Z"
-    },
-    {
-      "id": "U2lzbGV5IFBhcmlzIGFwcm",
-      "title": "Sisley Paris apresenta coleção Mille Fleurs para a primavera de 2027 no Japão",
-      "summary": "Edição limitada reúne emulsão facial e três bálsamos labiais em embalagens com ilustrações florais da artista polonesa Elżbieta Radziwiłł. A Sisley Paris prepara a chegada da coleção Mille Fleurs, desenvolvida para a primavera de 2027. A linha reúne dois pr...",
-      "url": "https://cosmeticinnovation.com.br/sisley-paris-apresenta-colecao-mille-fleurs-para-a-primavera-de-2027-no-japao/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-11-30T19:04:45.000Z"
-    },
-    {
-      "id": "VGhlb2Rvcm9zIEthbG90aW",
-      "title": "Theodoros Kalotinis lança Marshmallow Cookies na Grécia",
-      "summary": "Fragrância combina notas de massa de biscoito amanteigada, açúcar, baunilha e marshmallow, explorando referências à confeitaria A marca grega de perfumaria Theodoros Kalotinis apresenta Marshmallow Cookies, um Eau de Parfum inspirado no aroma de biscoitos r...",
-      "url": "https://cosmeticinnovation.com.br/theodoros-kalotinis-lanca-perfume-marshmallow-cookies-na-grecia/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T18:46:48.000Z"
-    },
-    {
-      "id": "QnJ1bmEgVGF2YXJlcyByZW",
-      "title": "Bruna Tavares renova embalagem do BT Plush Neutro e apresenta BT Case",
-      "summary": "Produto multifuncional ganha nova embalagem, enquanto marca apresenta o BT Case como acessório para transportar o BT Plush. A Bruna Tavares apresenta uma nova embalagem para o BT Plush Neutro, mantendo a fórmula e as características da versão anterior. O pr...",
-      "url": "https://cosmeticinnovation.com.br/bruna-tavares-renova-embalagem-do-bt-plush-neutro-e-apresenta-bt-case/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-30T17:56:44.000Z"
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-30T17:20:26.000Z"
     },
     {
       "id": "Q2xhcmlhbnQgcmVmb3LDp2",
@@ -305,6 +317,18 @@
       "publishedAt": "2026-11-27T13:31:08.000Z"
     },
     {
+      "id": "U2xlaWdocyB0aGUgRGFtYW",
+      "title": "Sleighs the Damage",
+      "summary": "Cobertura publicada por Clube de Criação monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iQWZKUXBZb1QwM1JGVVFjV3QwdkVKMmRYLXNnQ0N2S0tFYWtENlNhaUVWNExHSnRtejdrdlJ1allwRm0wVjhPck1GcVgtRWg4OTduY3ZfVlNrTXhmZzZYY21UX1l3TkxM?oc=5",
+      "publisher": "Clube de Criação",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-27T13:29:53.000Z"
+    },
+    {
       "id": "UG9yIGRlbnRybyBkYSByb3",
       "title": "Por dentro da rotina de cuidados capilares de Gracyanne Barbosa",
       "summary": "Cobertura publicada por Globo monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
@@ -317,18 +341,6 @@
       "publishedAt": "2026-11-26T12:58:14.000Z"
     },
     {
-      "id": "QW52aXNhIHByb8OtYmUgc2",
-      "title": "Anvisa proíbe shampoo anticaspa com indicação de uso infantil",
-      "summary": "Cobertura publicada por CNN Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNmN4bVNuQXpSeXRkNGx0WXYybHdUaG8zVTg4d2dqNzd5T0MtVG9RZ3RwUnZPZldVUEw2bkI1bTBYU3VlWVNUbWdIcjhvc3BGWnlZQkEwN2kxYUhxa0M5Z0ZzVE00NXFNNTh6cVFZOHNEam9UVDFnWlFHbVUxQUl0VHVyM041R3p0bGY2YzFoc2Zua0hLalRtRFRXZXdlZw?oc=5",
-      "publisher": "CNN Brasil",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-23T14:20:12.000Z"
-    },
-    {
       "id": "QSBBZ8OqbmNpYSBOYWNpb2",
       "title": "A Agência Nacional de Vigilância Sanitária (Anvisa) proibiu a venda e determinou, nesta segunda-feira, o recolhimento do Shampoo em barra Anticaspa da DC Biocosméticos com indicação de uso para o público infantil. Segundo o regulamento publicado n",
       "summary": "Cobertura publicada por Instagram monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
@@ -338,7 +350,7 @@
       "region": "BR",
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-23T08:00:00.000Z"
+      "publishedAt": "2026-11-23T20:18:01.000Z"
     },
     {
       "id": "Q29zbcOpdGljb3MgZ2FuaG",
@@ -365,6 +377,66 @@
       "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
+      "id": "QnJhc2lsIGZhY2lsaXRhIG",
+      "title": "Brasil facilita exportação de cosméticos para América Latina",
+      "summary": "Cobertura publicada por Tribuna do Paraná monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWElxZlhCd1FMOURDQ0JtWkdGV0Y0bkpJd2ZWNDFWTUozaFFMR0NoUW85dVV0ODNFLWhxSmNQc0hRUDVraGMwZk1lWTItMW1WYmRwVlJlSjk2WkVkbmxqcS1xVTRZaVhpNEVvZG5ELVVwZnJueGpRNHdLc2tCMzVnY0RwU19qSHZoZWR4TGxHT3gzMnNjMjA5S1VBSFF0R3VzV3JQVS13TEN6aHFzaVZvOWdLSW5qZ2fSAbwBQVVfeXFMT0l4T2NFZXB5eVdXMk9FUVh0YWhQd281Yk9NeEd1T0RrajlaWWpNTnlQMWcxN2ZhQ0pyQmt3LWdBeG9ZdW55WVp3VkhDZzhpSHh1YUd6YWlIMWpmOXpkQmc5ZUtycWk2alRPMUhISmlaQ2JJX3B1RTNGQ1Y4Y0pZOVRjWHVXTDEzNmdYREN2bVNZQVQ4blh6OXU4YkFITXM4c1I4bkVEN3Z5SlVPcXJQdC02REF2TlVnb2lWa2g?oc=5",
+      "publisher": "Tribuna do Paraná",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "id": "U3VhZGEgZSBKw7psaWEgU2",
+      "title": "Suada e Júlia Sette lançam collab de cuidados capilares",
+      "summary": "Cobertura publicada por Rota Cult monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVE5PZFlXdTFjZW1BdncxVERZa2RPNEpEMUxwY1R5VGFZTlRqaGdzTnAtOFpZTG1jckprcnRQNFFIM0ZJYTFEZURvVHR4OFppbXhHdzRaWFU5al9hTW40SzNOZWF6ei1vZ3o0YktkRGotWlNqVEhseW9YYmZFSzVPVmF3c3pwRkdTOGJxWHlTVTRXZw?oc=5",
+      "publisher": "Rota Cult",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-13T12:21:14.000Z"
+    },
+    {
+      "id": "U3VhZGEgZSBKw7psaWEgU2",
+      "title": "Suada e Júlia Sette lançam linha de cuidados capilares para quem pratica esporte",
+      "summary": "Cobertura publicada por Terra monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPZjVtMkZycDZOV1dzUUd2ekVUbjVNOVJaYmh4aXYxVWw1N0tFOHZiUnllbWV3ajh2bUZsanZKUHFNbWJITGhXVFVvakdHRXpBaENPNzA0bTVyREw4LWUzZnBYMmhIdndSX3ZHdE56RktmcXRCLXlYOFVmdERtcUFpWEFSR0pLb2p5SWV6MVJRVk9qbWJhVmF6QXFUa2hfR1dGTXBDRHFpckZFNW9WdDJKY3Vvb3YzVDBYakd4cXFaQnZzY2d5WFVEVWkxTEFYR3RCWGp3RnR2RGVvaEtKT2xKLVp4XzRTUmhleng1N0huRE5EVXNiTlN6WkZ2eUc5UEc3LUVEeHI1VVd0SE0?oc=5",
+      "publisher": "Terra",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-13T08:00:00.000Z"
+    },
+    {
+      "id": "VGVtdSByZWFsaXphIHByaW",
+      "title": "Temu realiza primeiro Brand Day com a marca brasileira de cuidados capilares Salon Line, reforçando apoio…",
+      "summary": "Cobertura publicada por Portal Revista Kdea 360 monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUXNnZVU0Vkg2QWZqWmxRMGZoc01Ed1JPU2hkb043RkZKaUJBUnJiQjJoYUVXeDhjc3BQMWdjNzM0VVJZQ0swZEFQa2FDdVlJWTI3OTlYTGtHcjdDTEtBX21GRVBZaTVUUk9lWnM3RTlfVWd0d2I1a3VNS3I3Wm5aZnQ3NFVtMUx5NzZSdWpfaVN2ZVNpc3NjbXE1UTJDQVdsRHNDWklLSFlSOXpOeC1saTRzVFVibnBSRkpvNkhPSnNQU3FqMzRtY3M3T215b3U1X2l4VmZYUHFnYmh6c1UxZUdXNFhHVHBDdWsycnZWa19SRDc4SFFDWlBwb3htOG9JVFJvLTJ2RThUdw?oc=5",
+      "publisher": "Portal Revista Kdea 360",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-12T20:57:07.000Z"
+    },
+    {
+      "id": "Um9zYW5hIFNhbnRvcyBjZW",
+      "title": "Rosana Santos celebra 15 anos na área da beleza e amplia atuação com foco em cuidados capilares, micropigmentação e formação profissional em São Gabriel da Palha",
+      "summary": "Cobertura publicada por es1.com.br monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXp3YzVhV0dEcVoxZW1SOVlhOVlDSTFmNUlaMGNJdHEySGpBdVFLU05qWXM5d0dXZm9LMzFSWENCZTRZUVYtYVdBUTByc0JJakt5bzBQeFFwNTY3MkR1Ni1wM3QtcjVJaEtSZ1JqNkgwSF8zejBocVZmNnhXTUZYaVRuZ1dfendXZGFRd3NGMDJaQ0Y3Q051bkpaQXlFeXN1WW42NEgtVmJlSjEyWHoxb053S0pUSlRyU3pxay1BTUtfS0RuRGFtSTdMUnY2aU43SDJhdVczLWtTZDVvQnZTckpkZ25NZFRhOVhDdQ?oc=5",
+      "publisher": "es1.com.br",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-11-12T08:00:00.000Z"
+    },
+    {
       "id": "SW5ub3ZhdGlvbiByZXNoYX",
       "title": "Innovation reshaping global cosmetics industry",
       "summary": "Cobertura publicada por China Daily monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
@@ -375,30 +447,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-10T08:00:00.000Z"
-    },
-    {
-      "id": "TWFzc2FnZW5zLCBlc2ZvbG",
-      "title": "Massagens, esfoliação e séruns: o que saber antes de aderir ao scalp care",
-      "summary": "Cobertura publicada por O GLOBO monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdZRUNkM2c1VzgwNnE3NWRqTmhhbkliSzY1OU5hTFZ0UHFxdFI0a283M0E2NGE4ODRUaUJxM1RoWXQzVFhKUWR0aGVRNm1FTXdMSVNndEhFSlYzb2hBOENSNzlDT2txZ3FCUTktTEd6dVNrVWxHNmpCRHJrVXp6WE5icmZ0YzBVYjlyX0ZiZll4eGg4UkI2ZEFDTUxEd181enpUVTI3a2l3QjVkNThqdExwZnRZT2g5TXFNMW5HcWxyeUXSAdIBQVVfeXFMT2VCNHdYa2ExMnFRNUhlOEVBS010NEdSMFhqemFxSVk2LXA5SUI3bVo0MHUyOHV5Vk1IWGlzdnU1aU0yUllxQjNtVmxtZFh2c3dTQ0RxZGxwS3o1M3VKaE5kS1ZUTzRPNjJDNUlTNGNSbUtWQWZyQ1M2V1B2LUc4WWRaQzdSS1hXV3JwS1NNZ2ZESXRmSDg4aGp1VWZZVF9FQlF1ZDJPWjNOSWh6dVZLUWxYbzFPZVIxeEpxcHBtazMwdlpUWVRtcjVPZlo1UDR3eDdn?oc=5",
-      "publisher": "O GLOBO",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
-      "publishedAt": "2026-11-08T08:00:00.000Z"
-    },
-    {
-      "id": "RGUgcGVyZnVtZXMgYSBjdW",
-      "title": "De perfumes a cuidados capilares: os lançamentos de beleza que valem a pena testar em novembro",
-      "summary": "Cobertura publicada por A Gazeta monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON2Izd1Z5RFZET1VjS09YaG00SExWVkJoS2dNZGIyMVFWV194OXMxcWZPUmtKbDI3MDRCUDI0cnRNM1BwdHdoOVFiRWQwNWkyLWJvRmhNRDZLeUN2TFpFZVpieEE5eXJfcUE3U05KcVE2S3c0ZDJpYXpQcS10NFg3RGFoUFpaenRUZ3A4TGdjTTdQZ2dGUXlRaExzRlFpcUFOaFhCaENZT0VjZW9fVmQ4ZlR6SXFlWWhmWUNYSTlkakJlWHNIT3ZQelh4d2xBWGM?oc=5",
-      "publisher": "A Gazeta",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-11-04T08:00:00.000Z"
     },
     {
       "id": "SmVubmlmZXIgTGF3cmVuY2",
@@ -425,16 +473,28 @@
       "publishedAt": "2026-10-28T07:00:00.000Z"
     },
     {
-      "id": "4oCYU2NhbHAgY2FyZeKAmT",
-      "title": "‘Scalp care’: dermatologistas explicam benefícios de cuidar do couro cabeludo",
-      "summary": "Cobertura publicada por Estadão monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzZrYWRuY3BSRkhYQ1ZqYWhzUmRfRW1nRVB4N2JoeWZHNTF5a2Ywa1Njck52bUd0MlJNRnNEaVdVV1ZydHFQOFJhTHViNWpMTy12ZloybTdBVDRjWUdlVmQ4VlozQWN1OFZWcmpoUlB6NkZUNUFxV3k2WmktSlVBajdxLUY1MW02cmlYaTc0Uzc0a3dyYThTRnY1UWNSOThkT0pzR1pTM2ppNkNwaU5YcjI1WmNPWTVITmVsVdIBwgFBVV95cUxQeGdDRnU3Q0lkd2twMkRnaldMYWgzTm9zWTlONHU5N1phVVdhdGRXUWFUWko3S1NSazYzeGZvZ1RlWWtXcVdTMm1wTzFiQU1xUVNIY2xhbmNFNThqQWdyZzB6d21nM2VqcTFhMmRqd3N5dDZ5LUhQRlIwRWFWbUkyX1VhR0NONG4xQlk0VUV3ZW4zYVZzNnBFQkl1cFV6dUg4dXFITFlTeWc4TkhnV1lRcjlSd3hnb3Q0RVJDUlBUNHN2UQ?oc=5",
-      "publisher": "Estadão",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
+      "id": "VGhlIEl0YWxpYW4gY29zbW",
+      "title": "The Italian cosmetics industry looks to the future from Bergamo",
+      "summary": "Cobertura publicada por Il Sole 24 ORE monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVmZ0WEVRbU9rblkwVmp1S2k2WVVtaU5qR3B3a0d0UnlHNExHclk3dDN0eTNQaktSZGxQRXFmT285NDFISmlzcDdCbXRBLVZuQ3VkRkEwMjl1d2ZWX1VGeHh3dHdOY01OUTJtMEpNRDhWb0U0ZEJwbWlSYWFEdWN0X0NoSWFzRk5KNHQzcnBCMkQ?oc=5",
+      "publisher": "Il Sole 24 ORE",
+      "feedName": "Global Beauty & Hair Innovation",
+      "region": "GLOBAL",
       "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
-      "publishedAt": "2026-10-28T07:00:00.000Z"
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-10-21T07:00:00.000Z"
+    },
+    {
+      "id": "QW52aXNhIHNpbXBsaWZpY2",
+      "title": "Anvisa simplifica regras e amplia mercado para cosméticos artesanais",
+      "summary": "Cobertura publicada por Brasil 247 monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSFFreVBKM09YaWFsREZ1NWtUOTBWc0k1d1VVWUJHRFRqRDNRSmFjcC1FRTBjTzNMTGxsQkM3a180eEltV2ljeG95bXlVOE5KNmI1c2NkUk5VTi12d0h2RW84NVN0MDJvMzFSTDR0X3Z0R2FURHF5eDdsaWlQVmZLQTNWa085WkpxQ0VSUVlTdlU0dlppWFJMWjFqQjA4RWIzVzRSUQ?oc=5",
+      "publisher": "Brasil 247",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
     },
     {
       "id": "QmVhdXR5IHRvIEJ1c2luZX",
@@ -447,6 +507,18 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-10-14T07:00:00.000Z"
+    },
+    {
+      "id": "Q29zbWV0aWNzIEJ1c2luZX",
+      "title": "Cosmetics Business reveals the top 5 hair care trends of 2026 in new report",
+      "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0g3OXllTzNPdmFoOFJDOXZIVjRORjMxNTZQY1c2aHhsU1hINE52Y0d6VXdPc3pqbFpkN1BzYlNxd3RqLXNlUjRKTTJpWVVhaFlqTnZ5YzFWSnVhU0lGVnVoV1VRU0oxbGd4N2pnNnZzdTlkU2JNYWM3c0xnd1QxNG9rUTc?oc=5",
+      "publisher": "Cosmetics Business",
+      "feedName": "Global Beauty & Hair Innovation",
+      "region": "GLOBAL",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-10-07T07:00:00.000Z"
     },
     {
       "id": "QW52aXNhOiB2ZWphIGEgbG",
@@ -471,78 +543,6 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-10-05T07:00:00.000Z"
-    },
-    {
-      "id": "QW52aXNhIHByb8OtYmUgdm",
-      "title": "Anvisa proíbe venda de cosméticos e manda recolher gel falsificado",
-      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWjlJdWI4akxBNGx1YWZnNGpOb29CUHZpZ3FhcmxPM25qYl9hN2xsZktpRDdCajVSOWNveklXRWZEdlk3ZnA5MzZKZFgtel9QQkxjMWpzS2NQNDlkcWpaZE54dFZMLTl1Nk52Z2JjTlBUZkY3elRzZlpLaHhmRWF6alRTblhNZzR2Q3g3WHgzTmtiTUMyeFhuNzA3MlZHMEdRYmQzWTVLNGJWZFNtdVRxM3prQVVpbmxWaTVDclVB?oc=5",
-      "publisher": "Agência Brasil",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-10-02T07:00:00.000Z"
-    },
-    {
-      "id": "QW52aXNhIGFwcm92YSByZW",
-      "title": "Anvisa aprova regularização de cosméticos artesanais",
-      "summary": "Cobertura publicada por Governo Federal monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXdDQ3FYdVotWlByWU9VNU5RbWJCRGstVUVRRDZ4dkZEOHdFRTd1WC03eE9pRHozU0IxT2ktd2o3SmFVSHM1c2lZZDlQUXlIdVRWQlFXWHFkRm5Wd1AyLUJIVHNGZ29zWUFEc0JlZ0J0NlNSR1VfbUVKZ1M0MjdvcGlvUF9QZWNPZzdJVEN1NDNjbHlqMGVWbV80cDRmV1ktUVQ5V004MzlGZi1jNlE?oc=5",
-      "publisher": "Governo Federal",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-09-30T07:00:00.000Z"
-    },
-    {
-      "id": "Sy1iZWF1dHk6IEJyYXNpbC",
-      "title": "K-beauty: Brasil acompanha alta global e vendas sobem 135%",
-      "summary": "Cobertura publicada por CNN Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGVXOU9yQzV2QnBlVkpZa0dOTmVNUlQ4djRURXlkSWE1cE8xT1pjVjhrYWl6WmlXdjRjMDR3QXA0MUFydFEyb3hHd3hjZjA5UC16T2pMSzdwc2V3TkpKRXlQTllUakJ3U3QtR2p1OWNOUUhZLW13bzFmaUpxQUlvYzdsTC1OaXU5TEJBYTc2cUVyZ1NEQlh5aHFSeVE5LXROR3FYc3huUnZRNFRwT1E?oc=5",
-      "publisher": "CNN Brasil",
-      "feedName": "Radar HPPC Brasil (Google News)",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-09-25T07:00:00.000Z"
-    },
-    {
-      "id": "QmlvIEV4dHJhdHVzIGFwcm",
-      "title": "Bio Extratus apresenta linha de cuidados capilares de Monster High",
-      "summary": "Cobertura publicada por GKPB - Geek Publicitário monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9WNlB1N1hUT3A5T0t3cEZvdmFFOWJNYkswTTZ3cTRnZnFnYUVSbkQzU2RYNDhEV3U0TndYblpMdXJRSVhxYUYyYWJwZjZqWHBmUU9uaEpZS3RJRVpkemIwR3NrMA?oc=5",
-      "publisher": "GKPB - Geek Publicitário",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-09-21T07:00:00.000Z"
-    },
-    {
-      "id": "ZS5sLmYuIG5vIEJyYXNpbC",
-      "title": "e.l.f. no Brasil leva cosméticos acessíveis a mercado que faturou R$ 200 bilhões",
-      "summary": "Cobertura publicada por Economic News Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPelVBVXlzcWRnT1lFeHNEcUlyRzJObHl6dkltSS12OHNBTTF2QWF3bjV0UmN6R3J1bGlLZjJsNmJwVDBySUpUUjR5SC0zeU5zT0ppQXdpemtocllNRnJ5Yi1BNEYwT0JVT1NwOUR4UVlJbVFreUlzZE5fN0d4MlRQUjItTXh5aXc0ZFloYVpfMA?oc=5",
-      "publisher": "Economic News Brasil",
-      "feedName": "Radar HPPC Brasil (Google News)",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-09-15T07:00:00.000Z"
-    },
-    {
-      "id": "UG9yIHF1ZSBhIHBlcmZ1bW",
-      "title": "Por que a perfumaria árabe está conquistando os produtos capilares?",
-      "summary": "Cobertura publicada por GZH monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTlBSY004cXNyazE2bVlMSVBHS1dSMDJrUDJUQ2NJbTl3ekZxUXN2TkxzcmlQUzl6VndGYlBJWWRGT3UxRzktV0s5R242VWR6MWtwZ2hYcTNuZXVzbXVaUEFhU3h3NlVWdWdZTjBuU1FhckZUSnlTVGdKS0QwU1RoNldteXNVRThEUG9Idl8xWGw5TnJlMzRfemdVUFhQR2pBdFRWWDlnc1E1RjZiU1RSRy1tRzZ6dFZZME9EMV9nc08ydHdreFZNeTBjTEQyZF9WZkx6SmNkbjJiSEFZTS1QR2U0SDR2Zw?oc=5",
-      "publisher": "GZH",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-08-10T07:00:00.000Z"
     }
   ]
 }
