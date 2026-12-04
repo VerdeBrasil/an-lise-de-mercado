@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:05:08.563Z",
+  "updatedAt": "2026-12-04T10:45:18.025Z",
   "totalCollected": 62,
   "sources": [
     {
@@ -36,33 +36,129 @@
       "id": "gnews-global-trends",
       "name": "Global Beauty & Hair Innovation",
       "ok": true,
-      "count": 10
+      "count": 8
     }
   ],
   "items": [
     {
-      "id": "TOKAmU9yw6lhbCBpbnZlc3",
-      "title": "L’Oréal investe € 1,5 bilhão em IA e fica até cinco anos à frente de concorrentes",
-      "summary": "Aporte de € 1,5 bilhão em tecnologia em 2025 fortalece o desenvolvimento de produtos, o marketing e as estratégias de comércio eletrônico. Os investimentos da L’Oréal em inteligência artificial (IA) e tecnologia podem colocar a companhia até cinco anos à fr...",
-      "url": "https://cosmeticinnovation.com.br/loreal-investe-e-15-bilhao-em-ia-e-fica-ate-cinco-anos-a-frente-de-concorrentes/",
+      "id": "UmV2b2x1dGlvbiBCZWF1dH",
+      "title": "Revolution Beauty amplia presença no varejo em parceria com a Primark",
+      "summary": "BH Los Angeles, Freedom e Revolution Skin integram o portfólio de beleza da varejista, com foco em maquiagem e skincare acessíveis A Revolution Beauty fortalece sua presença no varejo físico por meio de uma parceria com a Primark. Desde outubro, dez unidade...",
+      "url": "https://cosmeticinnovation.com.br/revolution-beauty-amplia-presenca-no-varejo-em-parceria-com-a-primark/",
       "publisher": "Cosmetic Innovation",
       "feedName": "Cosmetic Innovation",
       "region": "BR",
       "category": "Ativos, P&D & Ciência",
       "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-03T12:03:46.000Z"
+      "publishedAt": "2026-12-03T19:56:06.000Z"
     },
     {
-      "id": "Q2FybWVkIGFtcGxpYSBwb3",
-      "title": "Carmed amplia portfólio de body care com linha Brilho Tropical",
-      "summary": "Edição limitada traz body splash e hidratante corporal com efeito glow para perfumar, hidratar e refrescar nos dias quentes Após conquistar espaço no mercado de perfumação e cuidados corporais, Carmed anuncia o lançamento da fragrância Brilho Tropical, sua...",
-      "url": "https://cosmeticinnovation.com.br/carmed-amplia-portfolio-de-body-care-com-linha-brilho-tropical/",
+      "id": "U2V0b3IgZGUgSGFpcmNhcm",
+      "title": "Setor de Haircare cresce 42% e ganha destaque na beleza de prestígio",
+      "summary": "Venda online concentrou o crescimento do mercado de prestígio, com R$ 295 milhões a mais, enquanto as fragrâncias masculinas recuaram 3% O mercado brasileiro de beleza de prestígio faturou R$ 4,7 bilhões entre janeiro e agosto de 2026, com alta de 7% em val...",
+      "url": "https://cosmeticinnovation.com.br/setor-de-haircare-cresce-42-e-ganha-destaque-na-beleza-de-prestigio/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
+      "publishedAt": "2026-12-03T19:18:05.000Z"
+    },
+    {
+      "id": "TUJPT00gY29uZWN0YSBtYX",
+      "title": "MBOOM conecta maquiagem e cultura colecionável em evento de troca de glosses",
+      "summary": "Iniciativa em Indaiatuba (SP) explora o conceito de blind boxes para fortalecer o relacionamento com consumidores e estimular a formação de comunidades em torno da marca. A MBOOM leva a experiência de colecionar cosméticos ao ambiente físico com a realizaçã...",
+      "url": "https://cosmeticinnovation.com.br/mboom-conecta-maquiagem-e-cultura-colecionavel-em-evento-de-troca-de-glosses/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Tendências & Conteúdo",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-03T19:14:55.000Z"
+    },
+    {
+      "id": "TXVzZSBjaGVnYSBhbyBCcm",
+      "title": "Muse chega ao Brasil e Natura integra o agente de IA à sua experiência de compra",
+      "summary": "Parceria com a Meta une conveniência e atendimento personalizado para consumidores da Natura e da Avon no ambiente digital, mantendo o cliente no controle O Muse, o agente de IA pessoal da Meta, chega ao Brasil e está disponível com a Natura e a Avon, ofere...",
+      "url": "https://cosmeticinnovation.com.br/muse-chega-ao-brasil-e-natura-integra-o-agente-de-ia-a-sua-experiencia-de-compra/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Tendências & Conteúdo",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-03T19:05:18.000Z"
+    },
+    {
+      "id": "TG9sYSBGcm9tIFJpbyBlIE",
+      "title": "Lola From Rio e BlueMan se unem em collab especial para celebrar o verão",
+      "summary": "Parceria entre duas marcas cariocas leva a identidade estética da BlueMan para embalagens exclusivas da linha Be(M)dita Praia, da Lola From Rio A Lola From Rio e a BlueMan se unem em uma colaboração que aproxima os universos da beleza e da moda praia em uma...",
+      "url": "https://cosmeticinnovation.com.br/lola-from-rio-e-blueman-se-unem-em-collab-especial-para-celebrar-o-verao/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-03T18:58:23.000Z"
+    },
+    {
+      "id": "QnVyYmVycnkgdHJhZHV6IG",
+      "title": "Burberry traduz a maciez do cashmere em nova fragrância",
+      "summary": "Cashmere Embrace Eau de Parfum integra coleção comemorativa dos 170 anos da marca britânica, com técnica olfativa inspirada na tecelagem de tecidos A Burberry apresenta Cashmere Embrace Eau de Parfum, fragrância que integra a Burberry Prorsum Collection, de...",
+      "url": "https://cosmeticinnovation.com.br/burberry-traduz-a-maciez-do-cashmere-em-nova-fragrancia/",
       "publisher": "Cosmetic Innovation",
       "feedName": "Cosmetic Innovation",
       "region": "BR",
       "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-03T18:58:00.000Z"
+    },
+    {
+      "id": "TWV6em8gY29tYmluYSBQRF",
+      "title": "Mezzo combina PDRN vegetal e tecnologias regenerativas em máscara facial",
+      "summary": "Máscara Jelly PDRN TETRA reúne três tecnologias voltadas ao cuidado cutâneo, associando entrega direcionada de ativos e experiência sensorial em protocolos profissionais A Mezzo explora o potencial do skincare regenerativo com a Máscara Jelly PDRN TETRA, de...",
+      "url": "https://cosmeticinnovation.com.br/mezzo-combina-pdrn-vegetal-e-tecnologias-regenerativas-em-mascara-facial/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-12-03T18:36:38.000Z"
+    },
+    {
+      "id": "UElOWSBsYW7Dp2EgdHLDqn",
+      "title": "PINY lança três máscaras de argila para peles acneicas",
+      "summary": "Com versões verde, rosa e preta, novidades combinam ativos para o cuidado com a oleosidade, a sensibilidade e a barreira cutânea A busca por soluções para controlar a acne e a oleosidade pode levar muitos consumidores a adotar rotinas agressivas, que acabam...",
+      "url": "https://cosmeticinnovation.com.br/piny-lanca-tres-mascaras-de-argila-para-peles-acneicas/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
-      "publishedAt": "2026-12-03T11:48:57.000Z"
+      "publishedAt": "2026-12-03T18:13:55.000Z"
+    },
+    {
+      "id": "TOKAmU9yw6lhbCBQYXJpcy",
+      "title": "L’Oréal Paris promove ativação da linha Elseve Collagen Lifter em Porto Alegre",
+      "summary": "Ação no varejo farmacêutico combina experimentação de produtos, brindes exclusivos e experiências interativas para aproximar a marca dos consumidores. A L’Oréal Paris investe em uma nova iniciativa de marketing experiencial para divulgar seu portfólio de cu...",
+      "url": "https://cosmeticinnovation.com.br/loreal-paris-promove-ativacao-da-linha-elseve-collagen-lifter-em-porto-alegre/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Tendências & Conteúdo",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-03T17:33:30.000Z"
+    },
+    {
+      "id": "UHJvdGVnaWRvOiBDb2xsYX",
+      "title": "Protegido: Collapeptyl™ da Ashland amplia a ciência do colágeno para os lábios",
+      "summary": "Não há resumo por ser um post protegido. O post Protegido: Collapeptyl™ da Ashland amplia a ciência do colágeno para os lábios apareceu primeiro em Cosmetic Innovation .",
+      "url": "https://cosmeticinnovation.com.br/collapeptyl-da-ashland-amplia-a-ciencia-do-colageno-para-os-labios/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-03T17:09:49.000Z"
     },
     {
       "id": "Q29yIGRvIEFubyAyMDI3Oi",
@@ -77,30 +173,6 @@
       "publishedAt": "2026-12-03T11:26:45.000Z"
     },
     {
-      "id": "QXZvbiBhcHJlc2VudGEgY2",
-      "title": "Avon apresenta coleção Fresh Summer com glosses que viram acessórios de celular",
-      "summary": "Linha reúne glosses aromatizados, charms colecionáveis e esmaltes jelly, além de edição limitada em parceria com a Beats para o Carnaval 2027. A Avon apresenta no Brasil a coleção Fresh Summer, que combina maquiagem, acessórios e referências à cultura pop e...",
-      "url": "https://cosmeticinnovation.com.br/avon-apresenta-colecao-fresh-summer-com-glosses-que-viram-acessorios-de-celular/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-02T20:18:07.000Z"
-    },
-    {
-      "id": "TGFuY8O0bWUgYXByZXNlbn",
-      "title": "Lancôme apresenta Ô Oui, nova fragrância da coleção Les Ô",
-      "summary": "A nova fragrância floral frutada combina lichia e Rosa e, em testes¹, despertou bom humor em 82% das consumidoras São Paulo, 02 de dezembro de 2026 – Lancôme amplia a coleção Les Ô com Ô Oui Eau de Toilette, fragrância que captura a essência do verão e trad...",
-      "url": "https://cosmeticinnovation.com.br/lancome-apresenta-o-oui-nova-fragrancia-da-colecao-les-o/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Tendências & Conteúdo",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-02T20:13:20.000Z"
-    },
-    {
       "id": "T2xpdmllciBkZSBTYWlnbm",
       "title": "Olivier de Saignes assume a presidência da Aptar Beauty",
       "summary": "A Aptar anunciou a nomeação de Olivier de Saignes como Presidente da Aptar Beauty. Ele sucede Marc Prieur no cargo e passa a integrar também o Comitê Executivo do Grupo. A mudança entra em vigor em 1º de janeiro de 2027. Desde 2022, Olivier de Saignes ocupa...",
@@ -111,78 +183,6 @@
       "category": "Mercado & Negócios",
       "verdeBrasilNote": "Radar Estratégico HPPC",
       "publishedAt": "2026-12-02T19:18:17.000Z"
-    },
-    {
-      "id": "TGFjZXMgdW5lIGNpw6puY2",
-      "title": "Laces une ciência e biodiversidade em nova linha de fortalecimento capilar",
-      "summary": "Após quatro anos de pesquisa, lançamento focado no couro cabeludo apresentou, em estudo independente, a diminuição na queda após 21 dias de uso de todas as participantes Referência em tratamentos naturais, o Laces tem no cuidado de dentro para fora a essênc...",
-      "url": "https://cosmeticinnovation.com.br/laces-une-ciencia-e-biodiversidade-em-nova-linha-de-fortalecimento-capilar/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
-      "publishedAt": "2026-12-02T19:17:25.000Z"
-    },
-    {
-      "id": "UHJvdGVnaWRvOiBGQzQ2Mj",
-      "title": "Protegido: FC4626 – HAIR GLASS: inovação em tratamento capilar de alto brilho",
-      "summary": "Não há resumo por ser um post protegido. O post Protegido: FC4626 – HAIR GLASS: inovação em tratamento capilar de alto brilho apareceu primeiro em Cosmetic Innovation .",
-      "url": "https://cosmeticinnovation.com.br/fc4626-hair-glass-inovacao-em-tratamento-capilar-de-alto-brilho/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
-      "publishedAt": "2026-12-02T18:13:35.000Z"
-    },
-    {
-      "id": "Q0FSRSBOYXR1cmFsIEJlYX",
-      "title": "CARE Natural Beauty estreia na categoria de sombras cremosas",
-      "summary": "Glow Eyeshadow chega em seis tonalidades com textura mousse, óleo de jojoba e vitamina E, combinando desempenho e cuidado com a pele A CARE Natural Beauty expande seu portfólio de maquiagem com o lançamento da Glow Eyeshadow, linha que marca a entrada da ma...",
-      "url": "https://cosmeticinnovation.com.br/care-natural-beauty-estreia-na-categoria-de-sombras-cremosas/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Conexão: Ativos Naturais & Biodiversidade",
-      "publishedAt": "2026-12-02T18:06:44.000Z"
-    },
-    {
-      "id": "SW4gVGhlIEJveCBleHBsb3",
-      "title": "In The Box explora tendência gourmand em coleção de fragrâncias",
-      "summary": "Com notas de pistache, caramelo, chocolate e castanhas, Latte Blends Collection apresenta cinco criações que traduzem a indulgência das bebidas cremosas em experiências olfativas A delicadeza do pistache, a textura aveludada do leite e a doçura docaramelo g...",
-      "url": "https://cosmeticinnovation.com.br/in-the-box-explora-tendencia-gourmand-em-colecao-de-fragrancias/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Tendências & Conteúdo",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-02T17:53:36.000Z"
-    },
-    {
-      "id": "QWRjb3MgcHJvamV0YSBmYX",
-      "title": "Adcos projeta faturamento de R$ 780 milhões e 200 lojas até 2027",
-      "summary": "Marca brasileira de dermocosméticos planeja crescer 20%, estrear no formato de quiosques e fortalecer sua atuação no varejo com foco em atendimento especializado e inovação. A Adcos prepara um novo ciclo de expansão no mercado brasileiro de dermocosméticos....",
-      "url": "https://cosmeticinnovation.com.br/adcos-projeta-faturamento-de-r-780-milhoes-e-200-lojas-ate-2027/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-02T14:10:13.000Z"
-    },
-    {
-      "id": "RW1iZWxsZXplIGFwcm94aW",
-      "title": "Embelleze aproxima Maxton das consumidoras com nova campanha e identidade visual",
-      "summary": "Com o conceito “Cores que vestem histórias”, marca de coloração capilar reúne celebridades e consumidoras reais em uma estratégia voltada à representatividade e à conexão com o público. A Embelleze apresenta uma nova fase de Maxton, marcada pela campanha “C...",
-      "url": "https://cosmeticinnovation.com.br/embelleze-aproxima-maxton-das-consumidoras-com-nova-campanha-e-identidade-visual/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-12-02T12:30:43.000Z"
     },
     {
       "id": "S2xhc23EkyBHcm91cCB0cm",
@@ -269,18 +269,6 @@
       "publishedAt": "2026-11-30T07:38:00.000Z"
     },
     {
-      "id": "RGV6IHByb2R1dG9zIGNhcG",
-      "title": "Dez produtos capilares acessíveis para controlar o frizz e recuperar o brilho",
-      "summary": "Cobertura publicada por Fato Paulista monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR2lWRDNnX25BU21aX1Ztckx2NWpJaHVHS1RKc1lyT2xVSk5zLUtOWjNkVHI3SDVITDVrbE9ob1UxTW4waVJnWEZJaGdjRE13QlZSYTZtN2hrRzdSWkF0TE90eGE3NFMzQTd1eVVVaEllcDZVTDRZY1pNMHZmYVZvZEN4TjJoYWRQeUJFTE5MZG8xY2JsT2VB?oc=5",
-      "publisher": "Fato Paulista",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
-      "publishedAt": "2026-11-29T14:52:15.000Z"
-    },
-    {
       "id": "w4lyaWMgRGVyb3VpbiBhc3",
       "title": "Éric Derouin assume a liderança da Faber-Castell Cosmetics como Diretor Geral",
       "summary": "A Faber-Castell Cosmetics anunciou a nomeação de Éric Derouin como Diretor Geral, cargo que assumiu em 1º de novembro de 2026. Com mais de 30 anos de experiência internacional nos setores de beleza, cosméticos, embalagens e manufatura, Derouin construiu uma...",
@@ -291,18 +279,6 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-11-28T19:48:00.000Z"
-    },
-    {
-      "id": "QmxhY2sgRnJpZGF5OiBkZS",
-      "title": "Black Friday: de remédios a suplementos a cosméticos, Anvisa lança cartilha digital para compras seguras na internet",
-      "summary": "Cobertura publicada por O GLOBO monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU0d4eEJnVnQzZkRnd2pfQmNMR0NROWxYNjVJTy1ubC15aFhBcUw4eFdxMUxvR1l5Y3IzZ1lpNWlJcGxwVVJGcl9JaTc0T1lPRFhrREtKSmVxdy00UTFiaDZxMmg4N2xzUk9IbFZNamZ1aGRfVnAzQzVkT1hrcTMwcVhVTVV2ZXVlRy1WeU9sTS0wbXFZSlBMS1ZWMDVSalVsS2V5SmtUTjg4ZGdaekI0bkNhY19mRE03VXFGLVF5NXZ2bjZsdXZyQXFfcVAweG9ldWs0dnlTdkpuTUxkSERFVUlvaDBtbDZmSnUyRmtSVE9vY3NESlRpbzJkR3hRcDDSAY4CQVVfeXFMT2NmVnlRcVpEckk4TURYc0V5YzZrMXJfU2s1THhDUzJPSmZ5WjAzMlpkUTJPMlZWaDJzNWxvSWg2all2NGh5QU5WM0tTT2RLak9VUjA2YnRwUEwxNWNMUDBhcEJZVTJpTWZpXzlrSzlIWl9pRUpPZndNYlRncnlzMDR6eW5MczFGN0hWWEYxb3R6aDdfbDFveFktT0tYRlpCV0NXdVNhOXlqX2VpOFQ5eXZ4anhtblhWZnNOc1paNjVLWGc2VTZXYW5Jc2Q5dk9nRjhRVnowc2JwbGd0ZThNNnRJTkZaNHpCaUV6bHR1NzJGWVJkUjV5SmwwZEd3WXBQbUVmYzdMdC1jb0NBUjdn?oc=5",
-      "publisher": "O GLOBO",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-11-27T13:31:08.000Z"
     },
     {
       "id": "Q29zbcOpdGljb3MgZ2FuaG",
@@ -401,18 +377,6 @@
       "publishedAt": "2026-10-28T07:00:00.000Z"
     },
     {
-      "id": "4oCYU2NhbHAgY2FyZeKAmT",
-      "title": "‘Scalp care’: dermatologistas explicam benefícios de cuidar do couro cabeludo",
-      "summary": "Cobertura publicada por Estadão monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPXzZrYWRuY3BSRkhYQ1ZqYWhzUmRfRW1nRVB4N2JoeWZHNTF5a2Ywa1Njck52bUd0MlJNRnNEaVdVV1ZydHFQOFJhTHViNWpMTy12ZloybTdBVDRjWUdlVmQ4VlozQWN1OFZWcmpoUlB6NkZUNUFxV3k2WmktSlVBajdxLUY1MW02cmlYaTc0Uzc0a3dyYThTRnY1UWNSOThkT0pzR1pTM2ppNkNwaU5YcjI1WmNPWTVITmVsVdIBwgFBVV95cUxQeGdDRnU3Q0lkd2twMkRnaldMYWgzTm9zWTlONHU5N1phVVdhdGRXUWFUWko3S1NSazYzeGZvZ1RlWWtXcVdTMm1wTzFiQU1xUVNIY2xhbmNFNThqQWdyZzB6d21nM2VqcTFhMmRqd3N5dDZ5LUhQRlIwRWFWbUkyX1VhR0NONG4xQlk0VUV3ZW4zYVZzNnBFQkl1cFV6dUg4dXFITFlTeWc4TkhnV1lRcjlSd3hnb3Q0RVJDUlBUNHN2UQ?oc=5",
-      "publisher": "Estadão",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
-      "publishedAt": "2026-10-28T07:00:00.000Z"
-    },
-    {
       "id": "QmVhdXR5IHRvIEJ1c2luZX",
       "title": "Beauty to Business: An international hub for the cosmetics industry",
       "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
@@ -451,9 +415,9 @@
     {
       "id": "Q29uaGXDp2EgYXMgcmVncm",
       "title": "Conheça as regras para produção artesanal de cosméticos",
-      "summary": "Cobertura publicada por Governo Federal monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "summary": "Cobertura publicada por GOV.BR monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZnlDTEVPTzJyc1pFWGJmSGlJMUxLX1VBUUlqbWFCQ3hVd1FuOW1OMW5qNmY1Mi1HWFh0VDZkNThKTlRES2xncjV1TGNCZkZDR0xWa1NhWGZlY0tNQ05oTVVKLVpOaVNCS1ZxdGJLQS1sVjl6ajYxMjhhTVU0Y05taDZXU0RVczRnbHItX0tnSGN4SmhjclVQcWZOVERsbFNFbVpPWDdNWGszRG5CbEFrWHVhemp2dkpN?oc=5",
-      "publisher": "Governo Federal",
+      "publisher": "GOV.BR",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
@@ -471,6 +435,18 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-10-05T07:00:00.000Z"
+    },
+    {
+      "id": "UHJvamV0byBSYXB1bnplbD",
+      "title": "Projeto Rapunzel: entenda a influência da lua crescente no cronograma capilar de outubro",
+      "summary": "Cobertura publicada por Fato Paulista monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZbmVoblczYWRMZGdleTByN245T2NxaXkzLW5EelJlYm9kM2Y3QlVpbk15ZXdobGRFTnl6NDU0ekFkcjhRaVZlREVTTmpRWDgwMUZWZlZBMGoxLU1wdWJLSGJDMUNkQ0F0Zm9HNUJDaXFPaEJxQlpUQ0JYUTE3b28?oc=5",
+      "publisher": "Fato Paulista",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-10-02T07:00:00.000Z"
     },
     {
       "id": "QW52aXNhIHByb8OtYmUgdm",
@@ -533,16 +509,40 @@
       "publishedAt": "2026-09-21T07:00:00.000Z"
     },
     {
-      "id": "VGhlIEl0YWxpYW4gY29zbW",
-      "title": "The Italian cosmetics industry continues to create value for the country",
-      "summary": "Cobertura publicada por Il Sole 24 ORE monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVm1TVGdDVjFtaGlFTElDLUdvY2p1Z25mb1hPTnp4U3UxNnVNZmQwaVBESFRyN0dZUWotXzNZSllHY3RvRF9ZbnNic1IzVm9YdDhndGR0Z0xfbWotV2NVUmJfU29RdUc0czF1cDM5QmJQckFfaFNYQjJKR3BJOUhYU0I2Sy1mZ1RFZUJndFpjckFoWEhKa3llRjR1V3NtR3RvNDV0WEVsVFhEVEkzV3NibGFR?oc=5",
-      "publisher": "Il Sole 24 ORE",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
+      "id": "RGFCZWxsZSByZWZvcsOnYS",
+      "title": "DaBelle reforça portfólio de cuidados capilares em campanha",
+      "summary": "Cobertura publicada por Marcas pelo Mundo monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTJiWElEVEpGdTVwZVlNenpuQUFNLUV3UExZN1NaTFpkTGxMbEFxUVBrcTRJWXhlM1JGcjlDR0t5Sng5S0ZTaDc2SGxFeWd0LUNhNFp5ZGRBbzF5SlQ5M1pKb1Fxd2FpVFdwYmgzcXNfbkdSTTNlUHJtRVpCcnYxZDl2RXBQSVQ1Zm81RDRkbktwSHNJQ0t4QVlQTE9qN014WVFTUFJB?oc=5",
+      "publisher": "Marcas pelo Mundo",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-09-17T07:00:00.000Z"
+      "publishedAt": "2026-08-28T07:00:00.000Z"
+    },
+    {
+      "id": "Q29zbcOpdGljb3Mgc2VtIH",
+      "title": "Cosméticos sem registro têm fabricação e venda proibidas pela Anvisa",
+      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOEtsRXpYS2kwOVJXeGVYQWhnTmFkQmtQVE53VVh5OUVOWlRwQm1xc2FLWWQ2dXlHMlJxY29nbHo1Y1hxRDVKTjR1VmFiNWViTHpTX3ZialljNVdrYmxwYW5sWGNqYkFMRVhQbzRIQmMtOFZjMEJpSmFyMDJZUFczc0lkZ2psOVJkX3FNeDdfMnlRMHl0dUNGNWJoQ2FCcGxXa2Y3QzJUWldsSnhxUlJSaWRJSkVySWxaSEhXS1ZuUGM?oc=5",
+      "publisher": "Agência Brasil",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-08-21T07:00:00.000Z"
+    },
+    {
+      "id": "T3BlcmHDp8OjbyBkbyBHYW",
+      "title": "Operação do Gaeco desbarata quadrilha que falsificava produtos capilares em Franca",
+      "summary": "Ministério Público do Estado de São Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQWJjR1VIcEktUWk1Vmd1WE8zZWxFN2I5b3Z2WUY5ZTE5UHN1OHhqeGlPbWRNX3hIazVsQ29Wd1NkR2JUXzFWZTI5dmdoNGFmNk01a3JMdEFqVVg0OTBUTEJETDJhWDJRQk51cm01UFczVUlaaU5rS3hDdzZmNkwxVnZGWmhVeXRkcFIza0dobTByYmlLMmhBOFlPcVREdmJiMVlVSUZqQVZMdDR4OWp3M2Ewbw?oc=5",
+      "publisher": "Ministério Público do Estado de São Paulo",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-08-07T12:06:46.000Z"
     }
   ]
 }
