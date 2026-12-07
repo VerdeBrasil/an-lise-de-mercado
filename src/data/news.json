@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:42:39.827Z",
+  "updatedAt": "2026-12-07T10:57:27.897Z",
   "totalCollected": 67,
   "sources": [
     {
@@ -41,16 +41,28 @@
   ],
   "items": [
     {
-      "id": "Tm92YXMgcmVncmFzIHBhcm",
-      "title": "Novas regras para cosméticos artesanais abre oportunidades para produtores do Nordeste",
-      "summary": "Cobertura publicada por Portal NE9 monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSko0RFl0bFItd2d3RTItR3cwaVNLSjRLenhuUWJ5WDl1YVZ0T21xdmh3eGZMeXVYM3N4b2xjdk52dVZyaGgxbE83b1YweXJibGdGYXZrUHU1OUZWWkdRN08tV3FfLTZndGRHRXJxZzdYem5QVl9xRjVETVFGM1I1MDBtVk5EWnkx0gGIAUFVX3lxTFBKSjREWXRsUi13Z3dFMi1HdzBpU0tKNEt6eG5RYnlYOXVhVnRPbXF2aHd4Zkx5dVgzc3hvbGN2TnZ1VnJoaDFsTzdvVjB5cmJsZ0ZhdmtQdTU5RlZaR1E3Ty1XcV8tNmd0ZEdFcnFnN1h6blBWX3FGNURNUUYzUjUwMG1WTkRaeTE?oc=5",
-      "publisher": "Portal NE9",
+      "id": "QW52aXNhIGVzdGFiZWxlY2",
+      "title": "Anvisa estabelece novas regras para fabricação e venda de cosméticos artesanais no Brasil",
+      "summary": "Cobertura publicada por Portal GIRO monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXJWUE9idjR2MnlBQmVzZ1VQN0FvU3Y4azdnR2diX2N3aXJrM2VuSTZqVGRBYlJCWXN4TkVUQ1ZVZzEwRVBzTWcyMUg2djJxTVpVU1lWZVEtMG95WVpTSlA1Qy1fZDQ1c0paMFBDRDhCTzAxb0hMaTZJQldjNzFjRllRZTdlRER1d0pRR1ozQnVzUV9VbzlwN2tMbURtSXJLVXVMQmVBMUVMUE10Vl95VzJ4anJmNWpDT3o5QWhqLUtzMWlQYUJRcU9CVUJJOWg5Z0hWTlZaSTF2Uzdlb3ZZR1ZMSUZkWHZ0bkVR?oc=5",
+      "publisher": "Portal GIRO",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-05T23:25:05.000Z"
+      "publishedAt": "2026-12-06T13:37:03.000Z"
+    },
+    {
+      "id": "QW52aXNhIHJlZ3VsYW1lbn",
+      "title": "Anvisa regulamenta produção e venda de cosméticos artesanais no Brasil",
+      "summary": "Cobertura publicada por OCP News monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSXktUWVqU3FJc05tUWZ4VU1rLXJQTDlXMGRnS1pyb3JGT3NQTFktX0Q4WldEeG1PV0JYRlotYlR4X3VUbDcwQldmc1RiY3VSV2xQMDJUbm5OR1BNaEduRkRhanY2dDhvYVJDVVU4Nno2dG9PSDBER2RGLVpaVkpJN0RETFFrSTRyRU9YWlhwLVpqcWNaOF9sbE0yTjAzQQ?oc=5",
+      "publisher": "OCP News",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-06T12:26:32.000Z"
     },
     {
       "id": "QW52aXNhIGVzdGFiZWxlY2",
@@ -63,18 +75,6 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-12-05T13:36:48.000Z"
-    },
-    {
-      "id": "UHJvZHXDp8OjbyBkZSBjb3",
-      "title": "Produção de cosméticos artesanais ganha regulamentação inédita no Brasil; saiba o que muda",
-      "summary": "Cobertura publicada por Âncora 1 monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHVxQjVoRGlBSDNQTWsxcXZaamdvUFQxU1ZxU2ZGNFV6NEo3cHBEc0lnODBaR3FpWV9BTWg0MXJJTG9iOEhHS3d1ckp6WGk1MFlJRUxXUVp1OERPNzhvdUxyTDRyX3pCQ3B6OFlBclRWNUtwalBGWmZhUUE3TjBkdzNlUG1ISlhJY2RMc0NOOUhHQ0locmU3Z1NNY2pJY3ZpQjlYQWVKR3dndGtIZ1lmaDVn?oc=5",
-      "publisher": "Âncora 1",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-05T12:47:00.000Z"
     },
     {
       "id": "UG9sw61jaWEgQ2l2aWwgZm",
@@ -159,6 +159,18 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-12-04T17:55:00.000Z"
+    },
+    {
+      "id": "Tm92YXMgcmVncmFzIHBhcm",
+      "title": "Novas regras para cosméticos artesanais abre oportunidades para produtores do Nordeste",
+      "summary": "Cobertura publicada por Portal NE9 monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fSkZsNTRvMEY1NDYwNjNvd21lSDNRZ1ZlWEhmeml5c2ZHQzgwZ1FBUFlQMlgyVG5SMkZMQTBaVVhvdEZVNWoyMjR2SllrZnhVTU9HN2xpd3AyZTBDR0lZa1JySkxsQ3BScnVheFgxRkpyYlZYYTVlVDNR?oc=5",
+      "publisher": "Portal NE9",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-04T17:25:46.000Z"
     },
     {
       "id": "QnJhw6kgcmVmb3LDp2EgcG",
@@ -281,35 +293,11 @@
       "publishedAt": "2026-12-04T14:20:23.000Z"
     },
     {
-      "id": "Vm9jw6ogcHJvZHV6IGNvc2",
-      "title": "Você produz cosméticos artesanais? Novas regras prometem reduzir burocracia",
-      "summary": "Cobertura publicada por viva.com.br monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeVpyLVFyRkgwOUtNMFkxVVozOGJyeGF0bDlNZTFMYndzMGlJS2V0ZXZGMkpqdkZiZFRnTUlpNHlqemdyX01EckdDdlV1Q0xxYmxDYTJCTlFfbWJjeUFrQTNPUTZSa2JhVGpOQXpuNW5RcElMQWRxd3hlSWdISlk1QWlxdUhwMk1MZEV4ZXM4VFQwTkdKZ3VROEg4MlR2U3Mydk5BSS1NRk9rUXVKejBlS1lrbTZyQXRCUi1Z?oc=5",
-      "publisher": "viva.com.br",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-04T14:07:00.000Z"
-    },
-    {
-      "id": "Q29tcHJvdSBjb3Ntw6l0aW",
-      "title": "Comprou cosmético pela internet? Veja como saber no site da Anvisa se o produto é regularizado",
-      "summary": "Cobertura publicada por Brasil 247 monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVGR2UlMtbFZNWGhKOGt2UEtOZ2JYRHFGbWFCc2I4VFJVODFLajJyQko1dHA3aXBsQ2w2U0k1OE9kM0tIdENaOS1rUXd5Ynp4T1dNWlUyQV8wZkVGSF9LMHpKMDRsYVJESXp4VWdlZnVBZzdHWV9TTE9seVdrQ1FuLXYySHBIV2taeEJNTmhUU0ZXNUpEVHE2Q1AtMVF4SWt6TmczTERKYzlOZVlIalBuTkJXYTlsUmhRdkpkQ0FYWWprOWNEMGxRLUh4LTR3MkF6T0ZocUlGWVF1QQ?oc=5",
-      "publisher": "Brasil 247",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-04T11:45:00.000Z"
-    },
-    {
       "id": "UmVncmFzIHBhcmEgcHJvZH",
       "title": "Regras para produção de cosméticos artesanais entram em vigor nesta sexta (4/12)",
-      "summary": "Cobertura publicada por GOV.BR monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "summary": "Cobertura publicada por Governo Federal monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT3VBdVNhNzNtUGp0WThvbi1ocUJSbExLOGItZUdUTThveWFhbjVNV1JRMXdWNWxabVpvNjdMbFlOZlFQRVFVcVZONGJuejI4NEV1RzJVSzBEYnQ0cFBsMlRrMmRSMVc4NEdScC1lTmlzZVhpbDRXZkpQYlZqYjhxSzVqLTdwV2pTendJX2VhcGJyeDJVN0pQVnlxTF9KRGhuQnlvMmdOLVlZb1NaOHI2S0t4TUpYdFFZY2JxaDNyQzdnOTVKTXl1ZFNUeE1KNlRBN3pHMktDWQ?oc=5",
-      "publisher": "GOV.BR",
+      "publisher": "Governo Federal",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
@@ -543,6 +531,18 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-10T08:00:00.000Z"
+    },
+    {
+      "id": "Q3VpZGFkb3MgZXNzZW5jaW",
+      "title": "Cuidados essenciais com o couro cabeludo no scalp care",
+      "summary": "Cobertura publicada por Correio do Povo Penedo monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZlFBdHdDNnhhdEd6QkRNcFFZNkdjUHhWMlhCUERuaTdnSHJlc09iVGtQUHhDSXBKZzdNbjBIcVMzMHppbEFON21NQ1hOaUJxM2xOUU10LXBFWUtQMGxwNWsyaEJKS19nTVVXak1kUGtHR1VZeFlyYjRyZmlReWtLM3lIdUhIcHJJU0ZPaUxsREdhcWt5LU5FdFN2UUJaOTN2S1MtOU8yRTFJVTFt?oc=5",
+      "publisher": "Correio do Povo Penedo",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
+      "publishedAt": "2026-11-08T08:00:00.000Z"
     }
   ]
 }
