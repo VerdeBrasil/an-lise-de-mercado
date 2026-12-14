@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T11:02:05.333Z",
-  "totalCollected": 55,
+  "updatedAt": "2026-12-14T11:42:25.170Z",
+  "totalCollected": 65,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -11,9 +11,8 @@
     {
       "id": "gnews-hppc-br",
       "name": "Radar HPPC Brasil (Google News)",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 12
     },
     {
       "id": "gnews-haircare-br",
@@ -42,6 +41,18 @@
   ],
   "items": [
     {
+      "id": "QW52aXNhIGF0dWFsaXphIH",
+      "title": "Anvisa atualiza regras para cosméticos que prometem clarear manchas na pele",
+      "summary": "Cobertura publicada por Arcos Notícias monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS19kU2dUdHpiRmc1LU55blB3c2p5eFdEQms3T0RxRE4wM1p6T2NOLUF3dHN5MExDeFliU3lmdHd3WXpRZG5VMlFMbFNOeWlMRkZ4N3RKbWJPLWotbXZVRFU4Y0tyeVpxOGxaRjRveHdQWWhwX0dyOXJrbEx2eVdxWS1NWWdQeGxXdjNaTjFmbmZrMGFYSGQycGlZV180d0lHbjNsU0FQM1Z3a2VCU2U2akRIMzQ5bG1mMzVRN0FlYw?oc=5",
+      "publisher": "Arcos Notícias",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-13T14:48:00.000Z"
+    },
+    {
       "id": "RGUgbWVkaWNhbWVudG9zIG",
       "title": "De medicamentos a cosméticos: Anvisa está mais rigorosa na fiscalização?",
       "summary": "Cobertura publicada por SBT News monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
@@ -52,6 +63,18 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-12-13T09:00:00.000Z"
+    },
+    {
+      "id": "TXVzZXUgZGUgRnJhZ3LDom",
+      "title": "Museu de Fragrâncias Xuelei é eleito um dos mais bonitos do mundo",
+      "summary": "O Museu de Fragrâncias Xuelei, na China, foi reconhecido como um dos museus mais bonitos do mundo durante a cerimônia do Prêmio Versailles 2026, realizada em 10 de dezembro, na sede da UNESCO, em Paris. A instituição está entre os sete museus internacionais...",
+      "url": "https://www.brazilbeautynews.com/museu-de-fragrancias-xuelei-e-eleito-um-dos-mais,6157",
+      "publisher": "Brazil Beauty News",
+      "feedName": "Brazil Beauty News",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-12T07:55:00.000Z"
     },
     {
       "id": "QW52aXNhIHByb8OtYmUgdm",
@@ -88,6 +111,18 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-12-11T20:16:39.000Z"
+    },
+    {
+      "id": "UGluayBDaGVla3MgaW5hdW",
+      "title": "Pink Cheeks inaugura primeiro ponto físico no MorumbiShopping, em São Paulo",
+      "summary": "A marca brasileira de beleza e cuidados pessoais para praticantes de esporte que nasceu no digital inaugura seu primeiro ponto de venda físico no MorumbiShopping, em São Paulo, marcando um novo momento na sua trajetória. Nascida no ambiente digital e presen...",
+      "url": "https://www.brazilbeautynews.com/pink-cheeks-inaugura-primeiro-ponto-fisico-no,6156",
+      "publisher": "Brazil Beauty News",
+      "feedName": "Brazil Beauty News",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-11T18:52:00.000Z"
     },
     {
       "id": "VnVsdCBhcHJlc2VudGEgQk",
@@ -150,18 +185,6 @@
       "publishedAt": "2026-12-11T12:00:35.000Z"
     },
     {
-      "id": "Um9zYW5hIFNhbnRvcyBjZW",
-      "title": "Rosana Santos celebra 15 anos na área da beleza e amplia atuação com foco em cuidados capilares, micropigmentação e formação profissional em São Gabriel da Palha",
-      "summary": "Cobertura publicada por ES1 monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQXp3YzVhV0dEcVoxZW1SOVlhOVlDSTFmNUlaMGNJdHEySGpBdVFLU05qWXM5d0dXZm9LMzFSWENCZTRZUVYtYVdBUTByc0JJakt5bzBQeFFwNTY3MkR1Ni1wM3QtcjVJaEtSZ1JqNkgwSF8zejBocVZmNnhXTUZYaVRuZ1dfendXZGFRd3NGMDJaQ0Y3Q051bkpaQXlFeXN1WW42NEgtVmJlSjEyWHoxb053S0pUSlRyU3pxay1BTUtfS0RuRGFtSTdMUnY2aU43SDJhdVczLWtTZDVvQnZTckpkZ25NZFRhOVhDdQ?oc=5",
-      "publisher": "ES1",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-12-11T09:14:18.000Z"
-    },
-    {
       "id": "Q2ltZWQgbGFuw6dhIGJyb2",
       "title": "Cimed lança bronzeador com FPS 50 da linha Bronzy",
       "summary": "Novidade combina fotoproteção e ação bronzeadora, reforçando a estratégia da companhia de alcançar R$ 50 milhões em faturamento na categoria em 2027 A Cimed expande seu portfólio de proteção solar com o lançamento do Bronzy FPS 50. A novidade complementa as...",
@@ -219,7 +242,7 @@
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-10T10:04:00.000Z"
+      "publishedAt": "2026-12-10T15:13:10.000Z"
     },
     {
       "id": "UHJvaGFsbCBhbXBsaWEgbG",
@@ -236,9 +259,9 @@
     {
       "id": "TsOpdnJhIEJlYXV0eSBsZX",
       "title": "Névra Beauty leva experiência de cuidados capilares ao paddock da Bradesco Stock Car Pro Series",
-      "summary": "Cobertura publicada por Sala da Notícia monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGF4Z09GdG1xM2l6c0JzVENfeDNFaWRjTmstSWxEUmt4VENrajQwWUhfYUc3UlFnWU4wWXN0ZXpncnJDME5FdENMc0E0bnQ3dm03MzZpMC1FQ2llVDFfLTl4VkVTRTl4S084UWpCY3NIQm45ZXZ5LXNybkRIWWVzdFp1ZUlKQzZJRXBRa0ZsZDlUUnQ5T20yYjBJUFIwUzZaQkFRd2t0RHBfT08xNHA2U25lYnpkWGVVQlA4VGJrTDVyMWZvQm02b2ZWUlhUNmhOQVEwVHY5d0FzX3ltQzhZTE9yOA?oc=5",
-      "publisher": "Sala da Notícia",
+      "summary": "Cobertura publicada por Gazeta de Pinheiros monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWkVFSm1fZ2Z6RGZyTGV0Y0hSbmtOQlNCd2RHQ0hLUlYtbjhBS29LV1J6cUphYzctM0tIellyTzloWU1oTHA1aGctTEt4ZlU2QlIxSHlvbTFXeFJ5WDJnNmI4cjBEZkhCc01mRWtlcDBSa1lKby10Qzk3MTVnZ2ZtV2c5WkVnX2xyTDlCYVB5RGtXVnBaS3lhOUVlTDVSeVNkWmpaOTRSRG0wWnFxR1BoeHdoSmJLTThNV0lLVGV5NlJiWWNSUVBhOEhac0ZZQ3ZaN2JrS00xRWl2Zw?oc=5",
+      "publisher": "Gazeta de Pinheiros",
       "feedName": "Radar Capilar & Hair Care (BR)",
       "region": "BR",
       "category": "Hair Care & Capilar",
@@ -342,6 +365,42 @@
       "publishedAt": "2026-12-07T18:44:35.000Z"
     },
     {
+      "id": "QW52aXNhIHByb8OtYmUgYm",
+      "title": "Anvisa proíbe body splash Enaldinho fabricado por empresa irregular",
+      "summary": "Cobertura publicada por VEJA monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSXBCWmY1QzRVMFRGOTVmYTVWOXlhQlAwWGVlcm1WdjFQSHAySmp0QXpfNVFkY1p0Wl80MGdOX0dCQmpsYUNud0xVaVdjRnVxcVBYSWtOSWF5Tm9uZmw1cEdXdjczdFRIODNQZmFfM0VyZDZUOHYtMGx2cTQxNkZ5eXotZnU2cDYxYURTY1VqV2pUdVFsOXlZbFdGcGZyeGRjdDBHd05fWExfM2kzR3c?oc=5",
+      "publisher": "VEJA",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "id": "QW52aXNhIGVzdGFiZWxlY2",
+      "title": "Anvisa estabelece novas regras para fabricação e venda de cosméticos artesanais no Brasil",
+      "summary": "Cobertura publicada por Portal GIRO monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLXJWUE9idjR2MnlBQmVzZ1VQN0FvU3Y4azdnR2diX2N3aXJrM2VuSTZqVGRBYlJCWXN4TkVUQ1ZVZzEwRVBzTWcyMUg2djJxTVpVU1lWZVEtMG95WVpTSlA1Qy1fZDQ1c0paMFBDRDhCTzAxb0hMaTZJQldjNzFjRllRZTdlRER1d0pRR1ozQnVzUV9VbzlwN2tMbURtSXJLVXVMQmVBMUVMUE10Vl95VzJ4anJmNWpDT3o5QWhqLUtzMWlQYUJRcU9CVUJJOWg5Z0hWTlZaSTF2Uzdlb3ZZR1ZMSUZkWHZ0bkVR?oc=5",
+      "publisher": "Portal GIRO",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-06T13:37:03.000Z"
+    },
+    {
+      "id": "Tm92YXMgcmVncmFzIHBhcm",
+      "title": "Novas regras para cosméticos artesanais abre oportunidades para produtores do Nordeste",
+      "summary": "Cobertura publicada por Portal NE9 monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fSkZsNTRvMEY1NDYwNjNvd21lSDNRZ1ZlWEhmeml5c2ZHQzgwZ1FBUFlQMlgyVG5SMkZMQTBaVVhvdEZVNWoyMjR2SllrZnhVTU9HN2xpd3AyZTBDR0lZa1JySkxsQ3BScnVheFgxRkpyYlZYYTVlVDNR?oc=5",
+      "publisher": "Portal NE9",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-04T17:25:46.000Z"
+    },
+    {
       "id": "QXB0YXIgQmVhdXR5IGFkYX",
       "title": "Aptar Beauty adapta suas tecnologias de spray para perfumes sem álcool",
       "summary": "A empresa, especializada em sistemas dispensadores, ampliou sua carteira de sprays, trazendo novas soluções para atender aos requisitos técnicos de fórmulas de perfumes que não contêm etanol, sejam elas à base de água, de óleo ou de glicóis. A Aptar Beauty...",
@@ -352,30 +411,6 @@
       "category": "Mercado & Negócios",
       "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
       "publishedAt": "2026-12-04T15:59:07.000Z"
-    },
-    {
-      "id": "SUZGIGFtcGxpYSBlc3RydX",
-      "title": "IFF amplia estrutura na Índia com novo centro de criação de fragrâncias",
-      "summary": "A IFF (International Flavors & Fragrances) acaba de inaugurar um novo centro de criação de fragrâncias em Mumbai, na Índia. Com o objetivo de ampliar sua atuação em um mercado em expansão, a empresa mais que dobra sua estrutura local dedicada a fragrâncias....",
-      "url": "https://www.brazilbeautynews.com/iff-amplia-estrutura-na-india-com-novo-centro-de,6147",
-      "publisher": "Brazil Beauty News",
-      "feedName": "Brazil Beauty News",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-03T22:32:00.000Z"
-    },
-    {
-      "id": "Q29yIGRvIEFubyAyMDI3Oi",
-      "title": "Cor do Ano 2027: Pantone escolhe Aqua Splash, um tom azul-esverdeado aquático",
-      "summary": "A Pantone elegeu o Pantone 14-4812 Aqua Splash como sua Cor do Ano de 2027. Resultado da combinação entre azul e verde, o tom é descrito pelo Pantone Color Institute como refrescante e revitalizante, evocando fluidez, agilidade e capacidade de adaptação. De...",
-      "url": "https://www.brazilbeautynews.com/cor-do-ano-2027-pantone-escolhe-aqua-splash-um,6146",
-      "publisher": "Brazil Beauty News",
-      "feedName": "Brazil Beauty News",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-03T11:26:45.000Z"
     },
     {
       "id": "Q29uaGXDp2EgYXMgcmVncm",
@@ -411,7 +446,31 @@
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-11-27T20:07:08.000Z"
+      "publishedAt": "2026-11-27T08:00:00.000Z"
+    },
+    {
+      "id": "Q29zbcOpdGljb3MgZ2FuaG",
+      "title": "Cosméticos ganham força e mercado deve ultrapassar R$ 250 bilhões no Brasil",
+      "summary": "Cobertura publicada por R7 Entretenimento monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQ1Awd0NUQkI5Z0poQ1VhMVROdmZEdlByYzlyUk90MjJrRHVUVlNGQUJLd0kza0sxNFJHUU13el9wM2k0WE00WGRIdi1jZ193R28wa3BlOEtRU0RQVF9sdVlVZV9waXppWHJBd1lZaWpjT094d0FTQ3dVYWhObXRPUllhaGpoVGNRMzhnaG5paFotWUl0VzNGNHloaU5uQnlpOWVqa0pSMmpHdUx1TVNTQnZmX3dab1ZFNkxiVHBORU5FMTdyZkFkVzRqV3hxaWh2QlExMlZ6ZW5CbVhj?oc=5",
+      "publisher": "R7 Entretenimento",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-21T08:00:00.000Z"
+    },
+    {
+      "id": "QnJhc2lsIHNpbXBsaWZpY2",
+      "title": "Brasil simplifica exportação de cosméticos para América Latina",
+      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2dNZURtQnRlNlpqOXVPOU9OaHF3VWZLY0ZuRzcyVjQtNXZPLUpRT3B0VjdDSFdtdG9BUWhBSmhZRjE4SG9OUzBEWnBZaGk5b3psdW44dUVUOXlHTnFUYjJvQnRFUVJXbE9CNWhnRmRzYXBxUXJaSzNROGVnallwTjBreVMzV0M2X2h5X2h6X0xVV3h4U1dZc3N2QWJEUnlmalRWdF9VT2FBUTdaM1ByWng0WXNkZHFEWjhHcw?oc=5",
+      "publisher": "Agência Brasil",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
     },
     {
       "id": "U3VhZGEgZSBKw7psaWEgU2",
@@ -484,66 +543,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-10-28T07:00:00.000Z"
-    },
-    {
-      "id": "UHJlZmVpdHVyYSBkZSBKb2",
-      "title": "Prefeitura de Joinville abre inscrições para capacitação sobre produção artesanal de cosméticos e perfumes",
-      "summary": "Cobertura publicada por Prefeitura de Joinville monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd2lJSTQzNjVVYXBDcmdPSmVCOXYtX3E4WW1KSDc1TnQ4NnZGdEVVYjVRMTdwTllLOWxfWGJLcW5KRy1pUTdxMnd1MW9fcm5KMk1VUmdBS0lTZ2NQWDJscWc3QTM0VXhpN2F0QmVwOHEzc0N6QXV1RjhIQzRhOUNDeHFSbUlRNEVjNmc1OU4tTXVrLVBpeDVFdDF4UFFlWTJJc0t5Z3N6cFJST0F5emhyRmtjTDNYLTc4NVNKc2cyY0R0SjVWOFMzcEVLY056UmtzS09kTWRaZ3FrUlZkY2J2MUZ3?oc=5",
-      "publisher": "Prefeitura de Joinville",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-10-28T07:00:00.000Z"
-    },
-    {
-      "id": "w5NsZW8gYmlmw6FzaWNvIG",
-      "title": "Óleo bifásico e spray de algas: Jennifer Lawrence lança a Mes°, marca de cuidados capilares",
-      "summary": "Cobertura publicada por FFW monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHhEdjhhMFpQejNmRElkOUprSHp2QW91b19CYjcyNVZLRXVZcVVhZjVrZEEySkJkdEVHdWxzZHVwc3o4ZEJUdklnOHlCN3FNb05NOHc1bmJDQmgxNTktdEoxOHg2aDV5WWFSOGMwRnhuRXJ0YVlXZk9ZWFJJSk5fQnRLQ0lSUkdTMU1zWTEwUlMwMlJ4aEZGaGJCYTNGY1N4OWpIcXhRa3JXb2NNbU5SVTUtRDNMNy1pNXFISXF3OGlMUQ?oc=5",
-      "publisher": "FFW",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
-      "publishedAt": "2026-10-27T07:00:00.000Z"
-    },
-    {
-      "id": "QmVhdXR5IHRvIEJ1c2luZX",
-      "title": "Beauty to Business: An international hub for the cosmetics industry",
-      "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb2FybVQ0Z0RLMV9vdVBSQ2R4Y3BzMi1QdVlxakhSU0RjQjU3ejFiMllkakdOUXJRd1ZFcFF5MFVQNTVVN2NZVW5meW9HZkpEM1RucVh2aEtGMmRraXBLVllEYWVrTUpqZF9zY0hlOXVJUGtfOTdTTy13eFhWVGZLRTJONA?oc=5",
-      "publisher": "Cosmetics Business",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-14T07:00:00.000Z"
-    },
-    {
-      "id": "Q29uaGXDp2EgYXMgbm92YX",
-      "title": "Conheça as novas regras da Anvisa para cosméticos artesanais",
-      "summary": "Cobertura publicada por Prefeitura de São Paulo monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUFiUkdIX3FzQ3o1Ylc4SFRJbGluNmk0VHVCakpEdUpsQ1dKbUNmNF9oRG1CTHQ3N1JMUk16OVJpRHcyakxYU3FyanYtMVNxWktFbTlVWXkxdlFTaUo2VEdZY3h1VzdJSlliNXZZY2Y3REtOYUVsQklVaG4yUzJUZlNwU3JGSHI5dmNIQ01QU2VzdHp1S2lWelRmaVl5WUVXQWtmS0kzamYxbk5SZVZ0V21B?oc=5",
-      "publisher": "Prefeitura de São Paulo",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-10-07T20:25:37.000Z"
-    },
-    {
-      "id": "Q29zbWV0aWNzIEJ1c2luZX",
-      "title": "Cosmetics Business reveals the top 5 hair care trends of 2026 in new report",
-      "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR0g3OXllTzNPdmFoOFJDOXZIVjRORjMxNTZQY1c2aHhsU1hINE52Y0d6VXdPc3pqbFpkN1BzYlNxd3RqLXNlUjRKTTJpWVVhaFlqTnZ5YzFWSnVhU0lGVnVoV1VRU0oxbGd4N2pnNnZzdTlkU2JNYWM3c0xnd1QxNG9rUTc?oc=5",
-      "publisher": "Cosmetics Business",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-07T07:00:00.000Z"
     }
   ]
 }
