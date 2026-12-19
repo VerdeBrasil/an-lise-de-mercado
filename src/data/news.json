@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:28:27.869Z",
-  "totalCollected": 67,
+  "updatedAt": "2026-12-19T10:17:30.093Z",
+  "totalCollected": 66,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -41,136 +41,148 @@
   ],
   "items": [
     {
-      "id": "UmVub3ZhciBhIG7DqWNlc3",
-      "title": "Renovar a nécessaire, investir nos cuidados com a pele ou garantir produtos capilares de marcas reconhecidas sem gastar muito pode ficar mais fácil neste fim de ano. A VIP Cosméticos prepara uma oportunidade especial para os consumidores de Anápolis",
-      "summary": "Cobertura publicada por Instagram monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lcnlWdHN1Y0ZMZFN5QTNrQ0RGalo5clZtSWpvU3BVZlA3RHJFRlN5d2dpeWdmUWYydFp1LVZPVTlMZDIzd2s5RDI5LU9qbnk2N2c?oc=5",
-      "publisher": "Instagram",
+      "id": "Q2xpbmlxdWUgYW1wbGlhIG",
+      "title": "Clinique amplia linha Almost Lipstick com tom vermelho Hot Honey",
+      "summary": "Novo tom da linha Almost Lipstick combina pigmentação ajustável e hidratação para facilitar o uso do batom vermelho no dia a dia. A Clinique ampliou sua linha Almost Lipstick com o lançamento de Hot Honey, novo tom vermelho desenvolvido para oferecer maior...",
+      "url": "https://cosmeticinnovation.com.br/clinique-amplia-linha-almost-lipstick-com-tom-vermelho-hot-honey/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T20:30:29.000Z"
+    },
+    {
+      "id": "U29ub2NoaSBhcHJlc2VudG",
+      "title": "Sonochi apresenta linha capilar para combater os danos do cloro",
+      "summary": "Marca desenvolve formulações específicas para nadadores, combinando ingredientes de origem natural e ativos hidratantes para preservar a saúde dos fios A Sonochi estreia no mercado de cuidados pessoais com uma proposta direcionada às necessidades de nadador...",
+      "url": "https://cosmeticinnovation.com.br/sonochi-apresenta-linha-capilar-para-combater-os-danos-do-cloro/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Ativos Naturais & Biodiversidade",
+      "publishedAt": "2026-12-18T20:10:57.000Z"
+    },
+    {
+      "id": "R8OhdmVhIFBlcmZ1bWVzIG",
+      "title": "Gávea Perfumes lança À Ventura, coleção inspirada no verão e em três destinos brasileiros",
+      "summary": "Edição limitada reúne três eaux de parfum que traduzem diferentes momentos de noites em Copacabana, Salvador e Florianópolis O verão brasileiro é o ponto de partida de À Ventura, nova coleção da Gávea Perfumes. Inspirada na espontaneidade da estação, a novi...",
+      "url": "https://cosmeticinnovation.com.br/gavea-perfumes-lanca-a-ventura-colecao-inspirada-no-verao-e-em-tres-destinos-brasileiros/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T19:40:45.000Z"
+    },
+    {
+      "id": "UHVyZSBUcmFkZSBkZXNlbn",
+      "title": "Pure Trade desenvolve embalagem metálica em relevo para Jean Paul Gaultier",
+      "summary": "Projeto para a fragrância Gaultier Divine combina acabamento dourado, técnicas de gravação em relevo e componentes em polpa moldada A Pure Trade, empresa especializada no desenvolvimento de embalagens para marcas de cosméticos e perfumes de luxo, desenvolve...",
+      "url": "https://cosmeticinnovation.com.br/pure-trade-desenvolve-embalagem-metalica-em-relevo-para-jean-paul-gaultier/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-18T19:29:44.000Z"
+    },
+    {
+      "id": "QnlyZWRvIGluYXVndXJhIH",
+      "title": "Byredo inaugura sua primeira pop-up store no Brasil",
+      "summary": "Pop-up store no Shopping Cidade Jardim amplia a presença da marca sueca no Brasil e apresenta novas fragrâncias ao público. A marca sueca de perfumaria Byredo inaugurou, em 15 de dezembro de 2026, sua primeira loja própria no Brasil. Instalada no Shopping C...",
+      "url": "https://cosmeticinnovation.com.br/byredo-inaugura-sua-primeira-pop-up-store-no-brasil/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T19:20:22.000Z"
+    },
+    {
+      "id": "TOKAmU9yw6lhbCBQYXJpcy",
+      "title": "L’Oréal Paris lança primer com fixação de até 36 horas",
+      "summary": "Infaillible 36H Magnet Primer combina polímeros de aderência, vitamina C e textura milk-to-powder para prolongar a duração da maquiagem. A L’Oréal Paris amplia a linha Infaillible com o 36H Magnet Primer, primer facial desenvolvido para aumentar a fixação d...",
+      "url": "https://cosmeticinnovation.com.br/loreal-paris-lanca-primer-com-fixacao-de-ate-36-horas/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T19:01:16.000Z"
+    },
+    {
+      "id": "S2llaGzigJlzIGFwb3N0YS",
+      "title": "Kiehl’s aposta na creatina em novo sérum facial",
+      "summary": "Ultra Facial Glow Serum combina creatina vegana, fermento de lactobacilos e PHA em uma formulação voltada à hidratação e à luminosidade da pele A Kiehl’s amplia seu portfólio de skincare com o lançamento do Ultra Facial Glow Serum, sérum facial hidratante q...",
+      "url": "https://cosmeticinnovation.com.br/kiehls-aposta-na-creatina-em-novo-serum-facial/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T18:53:37.000Z"
+    },
+    {
+      "id": "RXN0w6llIExhdWRlciBlIF",
+      "title": "Estée Lauder e Stanford firmam parceria e avançam na ciência da longevidade",
+      "summary": "Parceria prevê estudo clínico de 12 meses para investigar os mecanismos moleculares do envelhecimento cutâneo e impulsionar inovações em skincare A compreensão dos processos biológicos que influenciam o envelhecimento da pele está no centro da nova colabora...",
+      "url": "https://cosmeticinnovation.com.br/estee-lauder-e-stanford-firmam-parceria-e-avancam-na-ciencia-da-longevidade/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T18:09:37.000Z"
+    },
+    {
+      "id": "RXZvbmlrIGluYXVndXJhIG",
+      "title": "Evonik inaugura laboratório de aplicações para o setor de beleza e cuidados pessoais no México",
+      "summary": "Nova estrutura amplia a capacidade de desenvolvimento conjunto de soluções com clientes e reforça a estratégia de inovação da empresa nas Américas. A Evonik inaugurou um novo Laboratório de Aplicação de Tecnologias na Cidade do México, com o objetivo de ace...",
+      "url": "https://cosmeticinnovation.com.br/evonik-inaugura-laboratorio-de-aplicacoes-para-o-setor-de-beleza-e-cuidados-pessoais-no-mexico/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T17:51:42.000Z"
+    },
+    {
+      "id": "QW5jZXN0cmFsaWRhZGUgZG",
+      "title": "Ancestralidade de ingredientes asiáticos inspira novas texturas para o cuidado corporal",
+      "summary": "A valorização de ingredientes reconhecidos pela ancestralidade asiática abre novas possibilidades para o desenvolvimento de cosméticos Entre eles está o arroz, cuja aplicação vem sendo explorada em diferentes categorias de cuidados pessoais. Segundo a Minte...",
+      "url": "https://cosmeticinnovation.com.br/ancestralidade-de-ingredientes-asiaticos-inspira-novas-texturas-para-o-cuidado-corporal/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Ativos, P&D & Ciência",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-18T17:50:08.000Z"
+    },
+    {
+      "id": "Tm92YSBsaW5oYSBkYSBTa2",
+      "title": "Nova linha da Skala Brasil aposta em três etapas do cronograma capilar",
+      "summary": "Cobertura publicada por Estado de Minas monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORDRnd1ZsVzNzbFMzc0xDNXFRMVZTZm1mMVFUYmNOdlAzZkhsOFJ6QWlMYnc3Sm1udDBTTmlFUVdlOXM2TzE2VzNMd1didFFZVUxGZmJvQ2luU293b3NiV1JUTTZPeEt1LW5KVHZxTWtUQ1NINkFISnAtcnBQdXltbTRGV3J6WjNNU0RaUjd2d2FDcWVBeDZ0TFVCTGE5Q2xGQW1uMzZRR3RZOVpKSG9JRXBIekhyNmtZSzE3OTJCLUg5ODktbnhUSVRGdk5LV3PSAdQBQVVfeXFMUGlvX2JZcVF6ZGtzRDd4N21YMlloVEttRXFIa3NfRnJfb3RBOGl2VkdBSWRwX2w1aWRtbzVCeUFzc3RORFpPeHBIUjNvZ1AtY3p6Z1Fza1BUcnVPbHpvdjRib0FSVUtIQVcyTHE5VXk0dUcwbVA0aWx4b1JFQzBncEVZdmZEbUU5aTVxbDZ6bDNfN3RMMHpmbnk0Wm9uQlgzcjBiY2J3X2g1RTh5cEJpOFhPVmFKVS16QnJQRXRVYnJIbVB1OHVVVnpjVWh6OTJjc3UwTzc?oc=5",
+      "publisher": "Estado de Minas",
       "feedName": "Radar Capilar & Hair Care (BR)",
       "region": "BR",
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-12-17T20:57:46.000Z"
+      "publishedAt": "2026-12-18T15:25:00.000Z"
     },
     {
-      "id": "UnVnw7NsIHJlbm92YSBhcH",
-      "title": "Rugól renova apresentação de seu creme facial mais clássico",
-      "summary": "Produto passa a se chamar Creme Facial Rugól Antissinais e tem conteúdo ampliado A Rugól, marca brasileira de cosméticos fundada em 1919, apresenta a nova fase de seu creme mais clássico, o Creme de Beleza Rugól, que passa a se chamar Creme Facial Rugól Ant...",
-      "url": "https://cosmeticinnovation.com.br/rugol-renova-apresentacao-de-seu-creme-facial-mais-classico/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
+      "id": "TWFyeSBLYXkgbm9tZWlhIE",
+      "title": "Mary Kay nomeia Deanna Fell como diretora de Cadeia de Suprimentos",
+      "summary": "A Mary Kay, empresa de venda direta de produtos de beleza com sede no Texas, nos Estados Unidos, anunciou a nomeação de Deanna Fell como diretora de Cadeia de Suprimentos. Ela se reportará a Deborah Gibbins, diretora de operações e diretora financeira da co...",
+      "url": "https://www.brazilbeautynews.com/mary-kay-nomeia-deanna-fell-como-diretora-de,6167",
+      "publisher": "Brazil Beauty News",
+      "feedName": "Brazil Beauty News",
       "region": "BR",
-      "category": "Tendências & Conteúdo",
+      "category": "Mercado & Negócios",
       "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T20:13:49.000Z"
-    },
-    {
-      "id": "S29sZXN0b24gY29uZWN0YS",
-      "title": "Koleston conecta beleza e futebol na final do Paulistão Feminino",
-      "summary": "Marca promove evento com transmissão da partida, serviços de beleza e experimentação de produtos, fortalecendo sua presença no esporte feminino A Koleston, marca do portfólio da Wella Company, amplia sua estratégia de marketing esportivo com uma ativação du...",
-      "url": "https://cosmeticinnovation.com.br/koleston-conecta-beleza-e-futebol-na-final-do-paulistao-feminino/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T20:08:01.000Z"
-    },
-    {
-      "id": "RmVuenphIGxhbsOnYSBsaW",
-      "title": "Fenzza lança linha masculina inspirada nos Vingadores: Doutor Destino",
-      "summary": "Coleção licenciada da Marvel reúne produtos de perfumaria e cuidados pessoais, reforçando a atuação da marca no universo da cultura pop A Fenzza, marca brasileira de cosméticos, maquiagem e skincare, amplia seu portfólio de produtos licenciados com o lançam...",
-      "url": "https://cosmeticinnovation.com.br/fenzza-lanca-linha-masculina-inspirada-nos-vingadores-doutor-destino/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T20:00:47.000Z"
-    },
-    {
-      "id": "T2xpdmUgWW91bmcgYW1wbG",
-      "title": "Olive Young amplia presença nos EUA com abertura de loja na Califórnia",
-      "summary": "Nova unidade na Califórnia reforça a expansão da varejista sul-coreana e acompanha a demanda por K-beauty nos EUA. A Olive Young, varejista sul-coreana especializada em beleza e cuidados pessoais, inaugura sua terceira loja nos Estados Unidos em 18 de dezem...",
-      "url": "https://cosmeticinnovation.com.br/olive-young-amplia-presenca-nos-eua-com-abertura-de-loja-na-california/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T19:57:37.000Z"
-    },
-    {
-      "id": "SmFjcXVlcyBKYW5pbmUgaW",
-      "title": "Jacques Janine inaugura pop-up store e distribui produtos no Outlet Premium",
-      "summary": "Marca aposta em experiência de consumo e distribuição de produtos para as primeiras 200 pessoas durante a inauguração A partir desta quinta-feira (17), a marca de cuidados capilares Jacques Janine inaugura sua pop-up store no Outlet Premium Imigrantes, em S...",
-      "url": "https://cosmeticinnovation.com.br/jacques-janine-inaugura-pop-up-store-e-distribui-produtos-no-outlet-premium/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-12-17T19:24:09.000Z"
-    },
-    {
-      "id": "UCZHIGFudW5jaWEgYXF1aX",
-      "title": "P&G anuncia aquisição da Drmtlgy e amplia atuação em dermocosméticos",
-      "summary": "Negócio amplia o portfólio de beleza da companhia e prevê investimentos em pesquisa e inovação para impulsionar a Drmtlgy. A Procter & Gamble (P&G) anunciou a aquisição da Drmtlgy, marca norte-americana de cuidados profissionais com a pele, em um movimento...",
-      "url": "https://cosmeticinnovation.com.br/pg-anuncia-aquisicao-da-drmtlgy-e-amplia-atuacao-em-dermocosmeticos/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T19:22:52.000Z"
-    },
-    {
-      "id": "SEVVUkEgYW1wbGlhIHBvcn",
-      "title": "HEURA amplia portfólio com três novas fragrâncias na Indonésia",
-      "summary": "Novidades na concentração Extrait de Parfum exploram diferentes perfis olfativos, com destaque para notas frutadas, florais e amadeiradas A marca indonésia de perfumaria HEURA ampliou seu portfólio com a introdução de três fragrâncias: Before You Leave, Nor...",
-      "url": "https://cosmeticinnovation.com.br/heura-amplia-portfolio-com-tres-novas-fragrancias-na-indonesia/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T19:22:09.000Z"
-    },
-    {
-      "id": "TWFyeSBLYXkgbGV2YSBleH",
-      "title": "Mary Kay leva experiências de beleza ao Réveillon Let’s Pipa",
-      "summary": "Marca estreia no festival com ativações que integram personalização de produtos, experimentação, autocuidado e entretenimento A Mary Kay amplia sua atuação no território do marketing de experiência com a estreia no Let’s Pipa, festival de Réveillon realizad...",
-      "url": "https://cosmeticinnovation.com.br/mary-kay-leva-experiencias-de-beleza-ao-reveillon-lets-pipa/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T18:47:20.000Z"
-    },
-    {
-      "id": "TOKAmU9jY2l0YW5lIGF1IE",
-      "title": "L’Occitane au Brésil aposta em balm multifuncional inspirado em doces brasileiros",
-      "summary": "Previsto para o início de 2027, Bombom Balm 3 em 1 combina maquiagem, hidratação e efeito glow para lábios, olhos e bochechas A L’Occitane au Brésil prepara o lançamento do Bombom Balm 3 em 1, novo produto multifuncional inspirado nos tradicionais docinhos...",
-      "url": "https://cosmeticinnovation.com.br/loccitane-au-bresil-aposta-em-balm-multifuncional-inspirado-em-doces-brasileiros/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T18:13:21.000Z"
-    },
-    {
-      "id": "RGF5bWFrZXVwIGFwcmVzZW",
-      "title": "Daymakeup apresenta kit compacto com cinco pincéis multifuncionais",
-      "summary": "Com cinco pincéis em um único conjunto, lançamento aposta na versatilidade e na praticidade para diferentes técnicas de maquiagem. A Daymakeup amplia seu portfólio de acessórios para maquiagem com o lançamento do SNAP KIT 5 IN ONE, conjunto que reúne cinco...",
-      "url": "https://cosmeticinnovation.com.br/daymakeup-apresenta-kit-compacto-com-cinco-pinceis-multifuncionais/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-17T18:07:50.000Z"
+      "publishedAt": "2026-12-18T12:38:58.000Z"
     },
     {
       "id": "TCdPcsOpYWwgYW1wbGlhIH",
@@ -305,18 +317,6 @@
       "publishedAt": "2026-12-12T06:18:00.000Z"
     },
     {
-      "id": "QW52aXNhIGxpYmVyYSBwcm",
-      "title": "Anvisa libera propaganda de cosméticos contra manchas da pele, mas proíbe prometer efeito sobre melasma",
-      "summary": "Cobertura publicada por Portal 98 FM Natal monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOci1GX2cyY0U2bWd4dmJNaXd4bzVFcjd0VC1PR2Roel9PTWZzSFpyZHVKMmQyZDJ3NHF5aUhhamEtQ2I3SVpua1hjUzcxMjBINGVDdm5CbndOY1ROY3l3UW1WcF9ua01wWEtNaXl5MXRPcUFELXctOHM3bGVkUHVBU0xtRVM0WXJXaFBpVHl4VEFjSk5oejJybk1KbFBDczNOSmRNaGNwYnczZjJtQlc3OXY3UEx0VXZmaHpzcUNVSmVKTjMyeTU5dHdIcE1LWVdrVXIyYVJtYmVlRWc?oc=5",
-      "publisher": "Portal 98 FM Natal",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-11T21:48:00.000Z"
-    },
-    {
       "id": "Q29tbyBhIHByb3Rlw6fDo2",
       "title": "Como a proteção solar diária está transformando as formulações",
       "summary": "Proteger-se do sol não é mais exclusividade do verão. Cada vez mais presente nas rotinas de cuidados com a pele e maquiagem, a proteção diária exige formulações que combinem filtros UV eficazes com texturas agradáveis e fáceis de aplicar. Para atender a ess...",
@@ -341,30 +341,6 @@
       "publishedAt": "2026-12-11T18:52:00.000Z"
     },
     {
-      "id": "QW52aXNhIG11ZGEgcmVncm",
-      "title": "Anvisa muda regras para cosméticos \"tira manchas\"; o que você precisa saber antes de comprar",
-      "summary": "Cobertura publicada por Rede Onda Digital monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHhLRVFiQVMzVDhSRVZrY3c1RmdWZFRCYlRERTlIWjNuWHJkdUdDWGhuTWFFY0tJZWItVDRabDE3VTlZQnE4WWx5NEREOTlITG5MM2hsU1BjdUFQV2o2NlBoUEdVRXpQUld3Zm1Benc3OG85dm8wX1I5ZVZXbkRQUWlGX1ZWa01nbGpSVHVLQlVjbVRfZmRvdVEtSVotMEp1eVVWd2dxX0E2YjdteXhLREE3Z0RKbHpOZGpPd2NidHB1aVJNTlE?oc=5",
-      "publisher": "Rede Onda Digital",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-11T14:58:00.000Z"
-    },
-    {
-      "id": "QW1lbmQgcmXDum5lIHF1YX",
-      "title": "Amend reúne quatro lançamentos de 2026 em guia de presentes de Natal",
-      "summary": "Para facilitar a escolha dos presentes de Natal, a Amend reuniu quatro lançamentos de 2026 em um guia que relaciona cada produto a diferentes perfis e hábitos de cuidado. Para quem gosta de manter o penteado impecável nas festas, o Fluido Modelador Segura a...",
-      "url": "https://www.brazilbeautynews.com/amend-reune-quatro-lancamentos-de-2026-em-guia-de,6162",
-      "publisher": "Brazil Beauty News",
-      "feedName": "Brazil Beauty News",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-10T11:59:00.000Z"
-    },
-    {
       "id": "QW52aXNhIGF0dWFsaXphIG",
       "title": "Anvisa atualiza entendimento sobre o uso do termo \"mancha\" em cosméticos",
       "summary": "Cobertura publicada por Governo Federal monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
@@ -374,7 +350,7 @@
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-10T10:04:00.000Z"
+      "publishedAt": "2026-12-10T08:00:00.000Z"
     },
     {
       "id": "UHJvaGFsbCBhbXBsaWEgbG",
@@ -399,30 +375,6 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-12-04T21:56:17.000Z"
-    },
-    {
-      "id": "Q29zbcOpdGljb3MgYXJ0ZX",
-      "title": "Cosméticos artesanais terão novas regras da Anvisa a partir desta sexta-feira",
-      "summary": "Cobertura publicada por Midiamax monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3RoMmZtdFotMXVWcU5xOWsxVWpyc1lFQVRic2R0cHY3RVhxT21rQlJHRm1yMUFSVTVSSnlrVjhqODFZZFdiem5BM3VoVXV4dHRSenpjSDlrRDBMVjFvS1hNWTlIOU5zSms3RUdPa2NXLXBKZEF1cHNFRVNQeHcyREh1T0I3aXpQYkN5c2ZQRnlZT0N4dFNhRk1STXBmRDNhUDYtLUZvX3FBN3dwbkJIZl9B?oc=5",
-      "publisher": "Midiamax",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-04T08:00:00.000Z"
-    },
-    {
-      "id": "Q29zbcOpdGljb3MgYXJ0ZX",
-      "title": "Cosméticos artesanais poderão ser vendidos online sem registro na Anvisa",
-      "summary": "Cobertura publicada por O Tempo monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbWwydS04aUJENm5iU0ZLTEJxRXhfZnlOSW9KQlJvVkNzTU1IaGZJVTNTQ1M5VjR6NmZxTUJwdXFad1lSY2R2SS1wdFRTZDd2Z3Znb1NzSjdMNjZOTXJUQkplWDlReE54dFhOUGxGVFlLeHdRT1UxeHo5NmJlYWFKV01PZWFSd2VWcVFtTmdvanh4WUpLSXJrZnVYTzBLWHNyY0NSbmJ6VUxudktLcjhUbU1wWExxNzlmMUdhVWlTSmtHdDIt?oc=5",
-      "publisher": "O Tempo",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
       "id": "UmVncmFzIHBhcmEgcHJvZH",
@@ -471,18 +423,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-27T13:29:53.000Z"
-    },
-    {
-      "id": "QmxhY2sgRnJpZGF5OiBkZS",
-      "title": "Black Friday: de remédios a suplementos a cosméticos, Anvisa lança cartilha digital para compras seguras na internet",
-      "summary": "Cobertura publicada por O GLOBO monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU0d4eEJnVnQzZkRnd2pfQmNMR0NROWxYNjVJTy1ubC15aFhBcUw4eFdxMUxvR1l5Y3IzZ1lpNWlJcGxwVVJGcl9JaTc0T1lPRFhrREtKSmVxdy00UTFiaDZxMmg4N2xzUk9IbFZNamZ1aGRfVnAzQzVkT1hrcTMwcVhVTVV2ZXVlRy1WeU9sTS0wbXFZSlBMS1ZWMDVSalVsS2V5SmtUTjg4ZGdaekI0bkNhY19mRE03VXFGLVF5NXZ2bjZsdXZyQXFfcVAweG9ldWs0dnlTdkpuTUxkSERFVUlvaDBtbDZmSnUyRmtSVE9vY3NESlRpbzJkR3hRcDDSAY4CQVVfeXFMT2NmVnlRcVpEckk4TURYc0V5YzZrMXJfU2s1THhDUzJPSmZ5WjAzMlpkUTJPMlZWaDJzNWxvSWg2all2NGh5QU5WM0tTT2RLak9VUjA2YnRwUEwxNWNMUDBhcEJZVTJpTWZpXzlrSzlIWl9pRUpPZndNYlRncnlzMDR6eW5MczFGN0hWWEYxb3R6aDdfbDFveFktT0tYRlpCV0NXdVNhOXlqX2VpOFQ5eXZ4anhtblhWZnNOc1paNjVLWGc2VTZXYW5Jc2Q5dk9nRjhRVnowc2JwbGd0ZThNNnRJTkZaNHpCaUV6bHR1NzJGWVJkUjV5SmwwZEd3WXBQbUVmYzdMdC1jb0NBUjdn?oc=5",
-      "publisher": "O GLOBO",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-11-27T08:00:00.000Z"
     },
     {
       "id": "QnJhc2lsIHNpbXBsaWZpY2",
@@ -543,6 +483,66 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-10-29T07:00:00.000Z"
+    },
+    {
+      "id": "SmVubmlmZXIgTGF3cmVuY2",
+      "title": "Jennifer Lawrence lança marca de cuidados capilares após três anos de desenvolvimento",
+      "summary": "Cobertura publicada por UOL monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUdRa2JpOHZwbThiTElzTWQzTmNnRDQ2aG0wdE40S1lOMHBaRklzaHBWV3pXUVFOQXNyRFcwWGFOZklmOTZmVUZ6a2hKZGN0cVRoNWZ0cV90SEFzMGkycFlWb2RpUEp6V2xsX3JnVzR6QlZYcFhFQVFQVU1uV3YwOG92WExsc24yRk90aDAwVzlmRXdGVk5zZ0xUSHJFYlJ0SENoRzJXYjcxRm1iV2Q5NlpXZVMtUnNuVC1qbzU3Y2dtWUh0NjExYTNpc3JiMW1TdWF0aHEtaw?oc=5",
+      "publisher": "UOL",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-10-28T07:00:00.000Z"
+    },
+    {
+      "id": "UHJlZmVpdHVyYSBkZSBKb2",
+      "title": "Prefeitura de Joinville abre inscrições para capacitação sobre produção artesanal de cosméticos e perfumes",
+      "summary": "Cobertura publicada por Prefeitura de Joinville monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd2lJSTQzNjVVYXBDcmdPSmVCOXYtX3E4WW1KSDc1TnQ4NnZGdEVVYjVRMTdwTllLOWxfWGJLcW5KRy1pUTdxMnd1MW9fcm5KMk1VUmdBS0lTZ2NQWDJscWc3QTM0VXhpN2F0QmVwOHEzc0N6QXV1RjhIQzRhOUNDeHFSbUlRNEVjNmc1OU4tTXVrLVBpeDVFdDF4UFFlWTJJc0t5Z3N6cFJST0F5emhyRmtjTDNYLTc4NVNKc2cyY0R0SjVWOFMzcEVLY056UmtzS09kTWRaZ3FrUlZkY2J2MUZ3?oc=5",
+      "publisher": "Prefeitura de Joinville",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-10-28T07:00:00.000Z"
+    },
+    {
+      "id": "w5NsZW8gYmlmw6FzaWNvIG",
+      "title": "Óleo bifásico e spray de algas: Jennifer Lawrence lança a Mes°, marca de cuidados capilares",
+      "summary": "Cobertura publicada por FFW monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHhEdjhhMFpQejNmRElkOUprSHp2QW91b19CYjcyNVZLRXVZcVVhZjVrZEEySkJkdEVHdWxzZHVwc3o4ZEJUdklnOHlCN3FNb05NOHc1bmJDQmgxNTktdEoxOHg2aDV5WWFSOGMwRnhuRXJ0YVlXZk9ZWFJJSk5fQnRLQ0lSUkdTMU1zWTEwUlMwMlJ4aEZGaGJCYTNGY1N4OWpIcXhRa3JXb2NNbU5SVTUtRDNMNy1pNXFISXF3OGlMUQ?oc=5",
+      "publisher": "FFW",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
+      "publishedAt": "2026-10-27T07:00:00.000Z"
+    },
+    {
+      "id": "QmVhdXR5IHRvIEJ1c2luZX",
+      "title": "Beauty to Business: An international hub for the cosmetics industry",
+      "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb2FybVQ0Z0RLMV9vdVBSQ2R4Y3BzMi1QdVlxakhSU0RjQjU3ejFiMllkakdOUXJRd1ZFcFF5MFVQNTVVN2NZVW5meW9HZkpEM1RucVh2aEtGMmRraXBLVllEYWVrTUpqZF9zY0hlOXVJUGtfOTdTTy13eFhWVGZLRTJONA?oc=5",
+      "publisher": "Cosmetics Business",
+      "feedName": "Global Beauty & Hair Innovation",
+      "region": "GLOBAL",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-10-14T07:00:00.000Z"
+    },
+    {
+      "id": "Q29uaGXDp2EgYXMgbm92YX",
+      "title": "Conheça as novas regras da Anvisa para cosméticos artesanais",
+      "summary": "Cobertura publicada por Prefeitura de São Paulo monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUFiUkdIX3FzQ3o1Ylc4SFRJbGluNmk0VHVCakpEdUpsQ1dKbUNmNF9oRG1CTHQ3N1JMUk16OVJpRHcyakxYU3FyanYtMVNxWktFbTlVWXkxdlFTaUo2VEdZY3h1VzdJSlliNXZZY2Y3REtOYUVsQklVaG4yUzJUZlNwU3JGSHI5dmNIQ01QU2VzdHp1S2lWelRmaVl5WUVXQWtmS0kzamYxbk5SZVZ0V21B?oc=5",
+      "publisher": "Prefeitura de São Paulo",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-10-07T20:25:37.000Z"
     }
   ]
 }
