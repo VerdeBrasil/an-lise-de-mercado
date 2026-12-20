@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T10:17:30.093Z",
-  "totalCollected": 66,
+  "updatedAt": "2026-12-20T10:18:54.980Z",
+  "totalCollected": 67,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -40,6 +40,30 @@
     }
   ],
   "items": [
+    {
+      "id": "RnVuZWQgcGFydGljaXBhIG",
+      "title": "Funed participa de guia inédito sobre produtos e cosméticos",
+      "summary": "Cobertura publicada por Agência Minas monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNXy0zLW9ON2ZDd1hnMXNLOTlQM2tNd1A3aFpTVlJQYU5kVGRId1dWVllDNS1ubXl5S05CSDRSbFdQVDdlQkY1azM0d3NkSzBMOTVoMV9fZmNsSTAzX2JFWXB4LXNRTjdpOXJGQWluZnpJZzRDZGtNcGJKVXFWX3pSYVFvOU90SHlTTktvQTZqQUdLQzFsUG1KLVowSDNmNzNsVUVEaGhaUk4xWnk5?oc=5",
+      "publisher": "Agência Minas",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-19T20:39:52.000Z"
+    },
+    {
+      "id": "RXVkb3JhIFNpw6BnZSBsYW",
+      "title": "Eudora Siàge lança Elixir Capilar com ação híbrida de tratamento e finalização",
+      "summary": "Validado com 100% de aprovação por Siàge Lovers antes mesmo da estreia oficial, o lançamento conta com a mais alta concentração da exclusiva Biotecnologia Affinité 4D em uma fórmula ultraleve com textura milk, que garante 72h de controle do frizz e reparaçã...",
+      "url": "https://cosmeticinnovation.com.br/eudora-siage-lanca-elixir-capilar-com-acao-hibrida-de-tratamento-e-finalizacao/",
+      "publisher": "Cosmetic Innovation",
+      "feedName": "Cosmetic Innovation",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
+      "publishedAt": "2026-12-19T12:00:03.000Z"
+    },
     {
       "id": "Q2xpbmlxdWUgYW1wbGlhIG",
       "title": "Clinique amplia linha Almost Lipstick com tom vermelho Hot Honey",
@@ -147,18 +171,6 @@
       "category": "Ativos, P&D & Ciência",
       "verdeBrasilNote": "Radar Estratégico HPPC",
       "publishedAt": "2026-12-18T17:51:42.000Z"
-    },
-    {
-      "id": "QW5jZXN0cmFsaWRhZGUgZG",
-      "title": "Ancestralidade de ingredientes asiáticos inspira novas texturas para o cuidado corporal",
-      "summary": "A valorização de ingredientes reconhecidos pela ancestralidade asiática abre novas possibilidades para o desenvolvimento de cosméticos Entre eles está o arroz, cuja aplicação vem sendo explorada em diferentes categorias de cuidados pessoais. Segundo a Minte...",
-      "url": "https://cosmeticinnovation.com.br/ancestralidade-de-ingredientes-asiaticos-inspira-novas-texturas-para-o-cuidado-corporal/",
-      "publisher": "Cosmetic Innovation",
-      "feedName": "Cosmetic Innovation",
-      "region": "BR",
-      "category": "Ativos, P&D & Ciência",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-18T17:50:08.000Z"
     },
     {
       "id": "Tm92YSBsaW5oYSBkYSBTa2",
@@ -317,6 +329,18 @@
       "publishedAt": "2026-12-12T06:18:00.000Z"
     },
     {
+      "id": "QW52aXNhIGxpYmVyYSBwcm",
+      "title": "Anvisa libera propaganda de cosméticos contra manchas da pele, mas proíbe prometer efeito sobre melasma",
+      "summary": "Cobertura publicada por Portal 98 FM Natal monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOci1GX2cyY0U2bWd4dmJNaXd4bzVFcjd0VC1PR2Roel9PTWZzSFpyZHVKMmQyZDJ3NHF5aUhhamEtQ2I3SVpua1hjUzcxMjBINGVDdm5CbndOY1ROY3l3UW1WcF9ua01wWEtNaXl5MXRPcUFELXctOHM3bGVkUHVBU0xtRVM0WXJXaFBpVHl4VEFjSk5oejJybk1KbFBDczNOSmRNaGNwYnczZjJtQlc3OXY3UEx0VXZmaHpzcUNVSmVKTjMyeTU5dHdIcE1LWVdrVXIyYVJtYmVlRWc?oc=5",
+      "publisher": "Portal 98 FM Natal",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-11T21:48:00.000Z"
+    },
+    {
       "id": "Q29tbyBhIHByb3Rlw6fDo2",
       "title": "Como a proteção solar diária está transformando as formulações",
       "summary": "Proteger-se do sol não é mais exclusividade do verão. Cada vez mais presente nas rotinas de cuidados com a pele e maquiagem, a proteção diária exige formulações que combinem filtros UV eficazes com texturas agradáveis e fáceis de aplicar. Para atender a ess...",
@@ -380,7 +404,7 @@
       "id": "UmVncmFzIHBhcmEgcHJvZH",
       "title": "Regras para produção de cosméticos artesanais entram em vigor nesta sexta (4/12)",
       "summary": "Cobertura publicada por www.gov.br monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNckl0NWdJZkp6ME5MbDNpY0JDcHVJV1BGZl81dmxBU1FReHZpNXNVbnRYX0pDTFNJV21wZm1yMVZQbmtBMzBaQmhoQ1RqWThzU2JIM3JsbWVzQzltRE94ODZPMk5JN0V0MWVUZnpsdWdWYUZSSk04X2draVdaTDFCNFVwRmhPcS1ZNUp4RjZreE1xV0Y0NThrNmlJbXBXZ3pQSk00cVppMUpLc0QtNkp2YnZLQ1YwZnYxMVA1SmNwbmE4SC00eWRSREJJRmRHMXgtcVhNeUJUVnpOQzdJeFhnakRsZ014Vkp1RG5HTXR3U2ktZGFqbEpoV3M0WDJqTlo5LTNWZXBtRGZIa3BXNlktQ3VDOWo0X2tFRG44YVhYV0FXVXFONWJiaGNMRHZpVGdES1JKNkZuclZhLUNFLXdWMndnRUhDQU05a0FISkhubG5ESTJuMEE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPZzFyX1Q0bjR0bGhVdldWU0F6VVU3ZmlYMXVzMmYzNks3TmlGQ3l5QW9JWXlFeG1wQThUX2pMRGZsRmpneGJGMnZMQmdqUU9sQXNsSVpKOFNjeW0xclkwaGw1Y0JKcGhQdE1qMHZYZ2hWOExKcVhmbzhTU05iZTdVU3plMVVwQXk1eEJaQXJ3Uk5Vc2ItWllVVE9mSHhMMkZnRkRudHNpNEdnQWdQMkNmLVJ6MDZ3MzdSR2FpdkRWVnhRTHZJem42cEV0X3dmcjdiM1B2SXVXQmdfa0NQU01jamIzVFdkRGRuLVpwN2h5dURqWEJKbU9LTEp3cGtQSmJxZFp3SEJ3clNJRTRGTFpFcVJ0ZTZmbEQ5N2JtcFZDOU9nTUh0cmxDNDNLbw?oc=5",
       "publisher": "www.gov.br",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
@@ -423,6 +447,18 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-27T13:29:53.000Z"
+    },
+    {
+      "id": "QmxhY2sgRnJpZGF5OiBkZS",
+      "title": "Black Friday: de remédios a suplementos a cosméticos, Anvisa lança cartilha digital para compras seguras na internet",
+      "summary": "Cobertura publicada por O GLOBO monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU0d4eEJnVnQzZkRnd2pfQmNMR0NROWxYNjVJTy1ubC15aFhBcUw4eFdxMUxvR1l5Y3IzZ1lpNWlJcGxwVVJGcl9JaTc0T1lPRFhrREtKSmVxdy00UTFiaDZxMmg4N2xzUk9IbFZNamZ1aGRfVnAzQzVkT1hrcTMwcVhVTVV2ZXVlRy1WeU9sTS0wbXFZSlBMS1ZWMDVSalVsS2V5SmtUTjg4ZGdaekI0bkNhY19mRE03VXFGLVF5NXZ2bjZsdXZyQXFfcVAweG9ldWs0dnlTdkpuTUxkSERFVUlvaDBtbDZmSnUyRmtSVE9vY3NESlRpbzJkR3hRcDDSAY4CQVVfeXFMT2NmVnlRcVpEckk4TURYc0V5YzZrMXJfU2s1THhDUzJPSmZ5WjAzMlpkUTJPMlZWaDJzNWxvSWg2all2NGh5QU5WM0tTT2RLak9VUjA2YnRwUEwxNWNMUDBhcEJZVTJpTWZpXzlrSzlIWl9pRUpPZndNYlRncnlzMDR6eW5MczFGN0hWWEYxb3R6aDdfbDFveFktT0tYRlpCV0NXdVNhOXlqX2VpOFQ5eXZ4anhtblhWZnNOc1paNjVLWGc2VTZXYW5Jc2Q5dk9nRjhRVnowc2JwbGd0ZThNNnRJTkZaNHpCaUV6bHR1NzJGWVJkUjV5SmwwZEd3WXBQbUVmYzdMdC1jb0NBUjdn?oc=5",
+      "publisher": "O GLOBO",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-11-27T08:00:00.000Z"
     },
     {
       "id": "QnJhc2lsIHNpbXBsaWZpY2",
@@ -507,42 +543,6 @@
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
       "publishedAt": "2026-10-28T07:00:00.000Z"
-    },
-    {
-      "id": "w5NsZW8gYmlmw6FzaWNvIG",
-      "title": "Óleo bifásico e spray de algas: Jennifer Lawrence lança a Mes°, marca de cuidados capilares",
-      "summary": "Cobertura publicada por FFW monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHhEdjhhMFpQejNmRElkOUprSHp2QW91b19CYjcyNVZLRXVZcVVhZjVrZEEySkJkdEVHdWxzZHVwc3o4ZEJUdklnOHlCN3FNb05NOHc1bmJDQmgxNTktdEoxOHg2aDV5WWFSOGMwRnhuRXJ0YVlXZk9ZWFJJSk5fQnRLQ0lSUkdTMU1zWTEwUlMwMlJ4aEZGaGJCYTNGY1N4OWpIcXhRa3JXb2NNbU5SVTUtRDNMNy1pNXFISXF3OGlMUQ?oc=5",
-      "publisher": "FFW",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
-      "publishedAt": "2026-10-27T07:00:00.000Z"
-    },
-    {
-      "id": "QmVhdXR5IHRvIEJ1c2luZX",
-      "title": "Beauty to Business: An international hub for the cosmetics industry",
-      "summary": "Cobertura publicada por Cosmetics Business monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb2FybVQ0Z0RLMV9vdVBSQ2R4Y3BzMi1QdVlxakhSU0RjQjU3ejFiMllkakdOUXJRd1ZFcFF5MFVQNTVVN2NZVW5meW9HZkpEM1RucVh2aEtGMmRraXBLVllEYWVrTUpqZF9zY0hlOXVJUGtfOTdTTy13eFhWVGZLRTJONA?oc=5",
-      "publisher": "Cosmetics Business",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-14T07:00:00.000Z"
-    },
-    {
-      "id": "Q29uaGXDp2EgYXMgbm92YX",
-      "title": "Conheça as novas regras da Anvisa para cosméticos artesanais",
-      "summary": "Cobertura publicada por Prefeitura de São Paulo monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUFiUkdIX3FzQ3o1Ylc4SFRJbGluNmk0VHVCakpEdUpsQ1dKbUNmNF9oRG1CTHQ3N1JMUk16OVJpRHcyakxYU3FyanYtMVNxWktFbTlVWXkxdlFTaUo2VEdZY3h1VzdJSlliNXZZY2Y3REtOYUVsQklVaG4yUzJUZlNwU3JGSHI5dmNIQ01QU2VzdHp1S2lWelRmaVl5WUVXQWtmS0kzamYxbk5SZVZ0V21B?oc=5",
-      "publisher": "Prefeitura de São Paulo",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-10-07T20:25:37.000Z"
     }
   ]
 }
