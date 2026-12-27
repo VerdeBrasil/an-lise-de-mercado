@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:57:00.844Z",
-  "totalCollected": 66,
+  "updatedAt": "2026-12-27T16:42:11.826Z",
+  "totalCollected": 65,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -159,18 +159,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-12-21T15:25:41.000Z"
-    },
-    {
-      "id": "QWNvcmRvIGluY2VudGl2YS",
-      "title": "Acordo incentiva regularização de indústria de cosméticos",
-      "summary": "Cobertura publicada por Agência Minas monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0NwV1V5d0pBQzdibEhfbXViMHRWWjlTNHFyenFSSXppVU1ia0lJc2pESkU5MEdfWl93MDdCYnFubUhVVXRRbnNHWGpoOTFxRjkxajB0MS1fbS1FREplNUE4REg0WURpcWUzUk5MZExVYXZCbnk1UVlUN3NmTWNVam1CQnNhTEJ1RExyLXdTSF90LWMyVy0xMG9yNE9JaTBscGR5djBYLTNZdw?oc=5",
-      "publisher": "Agência Minas",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-21T05:42:58.000Z"
     },
     {
       "id": "U2HDumRlIHBhcnRpY2lwYS",
@@ -510,10 +498,34 @@
     },
     {
       "id": "QnJhc2lsIHNpbXBsaWZpY2",
+      "title": "Brasil simplifica exportação de cosméticos para a América Latina",
+      "summary": "Cobertura publicada por Diário da Capital monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVJWNVhKOUtCQ2FqbTZGQ2cxVHlfZE90Mi1zZ0RNNGRDTTNCU0FySm45TEdPVFNCZmIwTlVYZVhzUG1KMzVWQlNyOFBQMVdJRmxnMXdJUmRnd2IxeTBOMnNZTW1FdnBBU0xqZUtlRlR4UHpZaEpia1M3SFpLMS1pNE5ZR19MdDU0XzlpdGFfMnJvUk1RMWg2MzN1cTNiYnlGWWczWA?oc=5",
+      "publisher": "Diário da Capital",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-21T13:31:34.000Z"
+    },
+    {
+      "id": "QnJhc2lsIHNpbXBsaWZpY2",
       "title": "Brasil simplifica exportação de cosméticos para América Latina",
       "summary": "Cobertura publicada por Agência Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2dNZURtQnRlNlpqOXVPOU9OaHF3VWZLY0ZuRzcyVjQtNXZPLUpRT3B0VjdDSFdtdG9BUWhBSmhZRjE4SG9OUzBEWnBZaGk5b3psdW44dUVUOXlHTnFUYjJvQnRFUVJXbE9CNWhnRmRzYXBxUXJaSzNROGVnallwTjBreVMzV0M2X2h5X2h6X0xVV3h4U1dZc3N2QWJEUnlmalRWdF9VT2FBUTdaM1ByWng0WXNkZHFEWjhHcw?oc=5",
       "publisher": "Agência Brasil",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "id": "QnJhc2lsIGZhY2lsaXRhIG",
+      "title": "Brasil facilita exportação de cosméticos para América Latina",
+      "summary": "Cobertura publicada por Tribuna do Paraná monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWElxZlhCd1FMOURDQ0JtWkdGV0Y0bkpJd2ZWNDFWTUozaFFMR0NoUW85dVV0ODNFLWhxSmNQc0hRUDVraGMwZk1lWTItMW1WYmRwVlJlSjk2WkVkbmxqcS1xVTRZaVhpNEVvZG5ELVVwZnJueGpRNHdLc2tCMzVnY0RwU19qSHZoZWR4TGxHT3gzMnNjMjA5S1VBSFF0R3VzV3JQVS13TEN6aHFzaVZvOWdLSW5qZ2fSAbwBQVVfeXFMT0l4T2NFZXB5eVdXMk9FUVh0YWhQd281Yk9NeEd1T0RrajlaWWpNTnlQMWcxN2ZhQ0pyQmt3LWdBeG9ZdW55WVp3VkhDZzhpSHh1YUd6YWlIMWpmOXpkQmc5ZUtycWk2alRPMUhISmlaQ2JJX3B1RTNGQ1Y4Y0pZOVRjWHVXTDEzNmdYREN2bVNZQVQ4blh6OXU4YkFITXM4c1I4bkVEN3Z5SlVPcXJQdC02REF2TlVnb2lWa2g?oc=5",
+      "publisher": "Tribuna do Paraná",
       "feedName": "Radar HPPC Brasil (Google News)",
       "region": "BR",
       "category": "Mercado & Negócios",
@@ -531,18 +543,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-10T08:00:00.000Z"
-    },
-    {
-      "id": "TWFzc2FnZW5zLCBlc2ZvbG",
-      "title": "Massagens, esfoliação e séruns: o que saber antes de aderir ao scalp care",
-      "summary": "Cobertura publicada por O GLOBO monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjdZRUNkM2c1VzgwNnE3NWRqTmhhbkliSzY1OU5hTFZ0UHFxdFI0a283M0E2NGE4ODRUaUJxM1RoWXQzVFhKUWR0aGVRNm1FTXdMSVNndEhFSlYzb2hBOENSNzlDT2txZ3FCUTktTEd6dVNrVWxHNmpCRHJrVXp6WE5icmZ0YzBVYjlyX0ZiZll4eGg4UkI2ZEFDTUxEd181enpUVTI3a2l3QjVkNThqdExwZnRZT2g5TXFNMW5HcWxyeUXSAdIBQVVfeXFMT2VCNHdYa2ExMnFRNUhlOEVBS010NEdSMFhqemFxSVk2LXA5SUI3bVo0MHUyOHV5Vk1IWGlzdnU1aU0yUllxQjNtVmxtZFh2c3dTQ0RxZGxwS3o1M3VKaE5kS1ZUTzRPNjJDNUlTNGNSbUtWQWZyQ1M2V1B2LUc4WWRaQzdSS1hXV3JwS1NNZ2ZESXRmSDg4aGp1VWZZVF9FQlF1ZDJPWjNOSWh6dVZLUWxYbzFPZVIxeEpxcHBtazMwdlpUWVRtcjVPZlo1UDR3eDdn?oc=5",
-      "publisher": "O GLOBO",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
-      "publishedAt": "2026-11-08T08:00:00.000Z"
     }
   ]
 }
