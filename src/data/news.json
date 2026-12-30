@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T17:37:01.154Z",
-  "totalCollected": 54,
+  "updatedAt": "2026-12-30T20:43:22.155Z",
+  "totalCollected": 67,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -11,9 +11,8 @@
     {
       "id": "gnews-hppc-br",
       "name": "Radar HPPC Brasil (Google News)",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 12
     },
     {
       "id": "gnews-haircare-br",
@@ -42,16 +41,52 @@
   ],
   "items": [
     {
-      "id": "QW52aXNhIHByb8OtYmUgcH",
-      "title": "Anvisa proíbe produtos falsificados utilizados em procedimentos cosméticos; veja quais",
-      "summary": "Cobertura publicada por Primeira Página monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLVFlZmJSLTVmRS1OaEpjYlFWT2RoaHNqZFJ3MVQ4SS02cVQ4Y0YxZG9tZnlRSWVfNUU0dGYtNldpdWZZZzJSM3JSa0VYNTlHWEZWQVZvWFQ0UEZ1NWFwbGN3X19jMzdFZ2RzUlVHcU1QcGl3bEFuUTJ4QWd2OTlmX1o1NWI2Mk1MVVBMd3BWZEk5NV9SQzg2NUZ3?oc=5",
-      "publisher": "Primeira Página",
+      "id": "QW52aXNhIHByb8OtYmUgdH",
+      "title": "Anvisa proíbe três produtos de limpeza da Goyazlimp e cosméticos da Ya",
+      "summary": "Cobertura publicada por Fatos de Mato Grosso monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXNZZUVfeVMzZEJTTVVRaXQxc0FJTEFBdGxPcHVVQUFINGF2VEJMV3NocVMxOW5mSEFveUFZR0J6d1lxUkFFSDVGMnZaNTl6Ty1YTkhrTEFTa3RjSmJmb01xaXVZUWgtMzhvZGRJMWFaakI3S1d5dklBdk9pM3RBbjEtbXZDaGFYSUZXcGMzMVpGWUkxcmJTekxNYV9jTUFkVkxidV9mUEJLTy0xZWJPV2h2ZERlc1l3OWgw?oc=5",
+      "publisher": "Fatos de Mato Grosso",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-29T13:55:00.000Z"
+      "publishedAt": "2026-12-30T18:04:00.000Z"
+    },
+    {
+      "id": "QW52aXNhIHByb8OtYmUgdm",
+      "title": "Anvisa proíbe venda e determina recolhimento de saneantes e cosméticos",
+      "summary": "Cobertura publicada por D24AM monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlp6aUF0WTZzdDJJeUU3N1ZHZXBFaDJ6cHVEWE1FUld3ZHdxSXc2Rm5jUi1jU2tpcEhrbUl1R2IyTjN3MDBUTEJsbTIzeVlmLUl1OVA5OWQyNTZMMFFHNHpJak5tajd5REhhZlNfY2kzMVNtbzBwVXhwQjFmU2lqNWlDR2lMNzlSSkJmeU5yYUZmNW1qeldvM3NGNzhyQ0xYWHNTbm9kNjR6OHM?oc=5",
+      "publisher": "D24AM",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-30T15:42:59.000Z"
+    },
+    {
+      "id": "QW52aXNhIGRldGVybWluYS",
+      "title": "Anvisa determina recolhimento de produtos de limpeza e proíbe fabricação e venda de cosméticos",
+      "summary": "Cobertura publicada por Âncora 1 monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMlFrN0twWVVCbjNNQU9GU0RiR1BjNlhfbGdXUGlsVVVxX2R2Y0tQOEN6cDczNDdrN2s1a05BRERxNE5vUHd5RlJoNTdSM19xb0daNTl6S1pLMnRKd1NBTHlmNWFzRkg2OUR1azRRVlJwOWRJZEkybW9LZmVwaENZRUI0b0NINXk5UTg4MmppeXAtLWxGYmx2amNVanBuM3VsS01uMXVYS0I1cXM5ZVdfYmtINlppNDJzOU9z?oc=5",
+      "publisher": "Âncora 1",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-30T14:05:00.000Z"
+    },
+    {
+      "id": "VUUgcHJvw61iZSBwcm9kdX",
+      "title": "UE proíbe produtos associados ao desmatamento com entrada em vigor de nova lei",
+      "summary": "Uma lei emblemática da União Europeia (UE) contra o desmatamento, considerada um grande avanço por ambientalistas, entrou em vigor nesta quarta-feira (30), após anos de atraso. No entanto, o texto tem provocado forte apreensão entre produtores rurais e come...",
+      "url": "https://www.brazilbeautynews.com/ue-proibe-produtos-associados-ao-desmatamento-com,6171",
+      "publisher": "Brazil Beauty News",
+      "feedName": "Brazil Beauty News",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-30T12:17:36.000Z"
     },
     {
       "id": "TCdPY2NpdGFuZSBhdSBCcs",
@@ -91,18 +126,6 @@
     },
     {
       "id": "QW52aXNhIHN1c3BlbmRlIH",
-      "title": "Anvisa suspende venda e uso de todos os cosméticos da marca Nutriminas",
-      "summary": "Cobertura publicada por BNews RN monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTF9IaG1nZFp5bnM5T1RwY1NXOGRUaXVRSkJEeUpUUEpYY1hkbjVhMkdoTzVERmo5VG14SXZ1QVNrVV9lSWNwMWNKSlMyRzNsUTFCa2tVUFBDZHdqTlhZSlp5M2RsSkozSDY4Y3BQOUxkbFZBcVotaXRRZ3lKejRieXpyczFXZG5SMUw4T1oxMkxNVlo4a2ItYkttaHRuMzZpajdub0lRZTVXN3h4V0twU2FYOXlqakky0gG-AUFVX3lxTE1pT3V4b043WjJzMjRuTHZZUjQtQUVQa0U0N2tGanMyXzllaGlHRTZiY2ZYcURBem1felRDaTk3SWRjZjZGeWZBVmhqQTVXQ0RMWHc1NU03TkdyYVgzVDRUbUQzcTBzeHctNnRodWQ4MTBWR29yR0ZDTzM5TUd3Y0ExTVVFbl9JSGdqYmhYRjZvX0NtcXFfNWRrY0JiNHFtQlhqVmVmNDNfd0FTRW8wNG1GQzQyYWpQSFBOM2doS1E?oc=5",
-      "publisher": "BNews RN",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-28T11:36:16.000Z"
-    },
-    {
-      "id": "QW52aXNhIHN1c3BlbmRlIH",
       "title": "Anvisa suspende todos os cosméticos da marca Nutriminas; entenda",
       "summary": "Cobertura publicada por SBT News monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVU5FcVlxb2NySE9ETjh0U1dPUlpudGRFaktaNy1NSGRfT05aR0N1a3dodFdtSnQzZnZVS3laTHlmV1JTb1AxcEFneHFnLXVBMGNnc05LVlJabVZTYVM1aUNGSXI3WGhqdFI1TUJPdWxkSS1jV1FqTkFZbTZyR3BROC1TNnF3MWtmR0ZaWVRYZFZ4N013V0dBV05aVmJqRXNOV3BIUEdudw?oc=5",
@@ -126,28 +149,16 @@
       "publishedAt": "2026-12-27T22:34:55.000Z"
     },
     {
-      "id": "QW52aXNhIHByb8OtYmUgdm",
-      "title": "Anvisa proíbe venda de alvejante e cosméticos; veja lista",
-      "summary": "Cobertura publicada por Pleno.News monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWFpBNHU1N3hockhDcEZYN0c4aTVUNnBZNGhmb05OZUw2Q3VEaENIY3JyQ3dUSjJoMVNLRXlodWN1YnlQeHJFdmdERGhQS0ZORzNjbGp0ZzlSRFhIRmNVRkJDcHRwMjk0S0lTM0hEeWdGSTQ4TGloSVgzOHhpM21wVjAxNjRxdzh4aE1SZlUxV3g?oc=5",
-      "publisher": "Pleno.News",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "id": "QW52aXNhIGRldGVybWluYS",
+      "title": "Anvisa determina retirada do mercado de incensos, cosméticos e produto médico por irregularidades",
+      "summary": "Cobertura publicada por Rádio Itatiaia monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUE1lZE5RdFdLekhhVnNaVmtCenU2S0xseEN3TmxvMUFJQlVKcmZnVVRlU1RuMTYwbFFXenhFNG5UUTNBREJuamtZRmhCZ09kZWRYRjUxNkFkbVByOTZfd3YyOWJWdTZiQnBGNkhwMjQ2MHV5N0lPeVo4dFQ1N1ZGTGFDN2I3UmFYLXFFSUc3ek5NcW1JdW02c29zUnB4X19qdjBOVzZWZThfUnljU3dDUTJHSDlKMEJiSDFwMktFSlBRd2pKODNpYXdZdm9WUzVWLUxacmRTdVJIZkdaeEE?oc=5",
+      "publisher": "Rádio Itatiaia",
+      "feedName": "Radar HPPC Brasil (Google News)",
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-25T17:33:00.000Z"
-    },
-    {
-      "id": "QW52aXNhIHByb8OtYmUgY2",
-      "title": "Anvisa proíbe comercialização de cosméticos e desinfetante para verduras por irregularidades",
-      "summary": "Cobertura publicada por Tribuna do Planalto monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU3JUWVB2TXBLeWdMQ05qZ0pPZUNrS2czZkxSbkJPYlBJaVVRSnhLMjNpM1p1LXZiMWY3aDc1eEtqZjBSXzVBUlE0V0pENTNXZlBNak40YllCcGhFM0JfUS01S3FhR0Z0N2VOcTRDSXhhdGJFdDRScFg3ZW5EWVRJbUlFaGdJMzZSVnJodzRPRDJKQUdpNl84NHdRLWVPY251S2M0?oc=5",
-      "publisher": "Tribuna do Planalto",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-23T19:39:00.000Z"
+      "publishedAt": "2026-12-22T08:00:00.000Z"
     },
     {
       "id": "QW52aXNhIHByb8OtYmUgdm",
@@ -159,7 +170,7 @@
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-22T20:16:00.000Z"
+      "publishedAt": "2026-12-22T08:00:00.000Z"
     },
     {
       "id": "UGhlYm8gY2VsZWJyYSBhIG",
@@ -354,6 +365,18 @@
       "publishedAt": "2026-12-17T17:59:36.000Z"
     },
     {
+      "id": "QXMgSXJtw6NzIEthbG9nZX",
+      "title": "As Irmãs Kalogeras Entram no Mercado de Cuidados Capilares",
+      "summary": "Cobertura publicada por Hypebae monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb19WYzhTMFN6SFVqTFVrcXhGWWR2LTJ1NFdnX29zemZfQTU4cVY2ZXRWc2JfakJTUUpsNlJ1VUJyU2s0RFRTTzRtME5fT3lsVW5EdGUzUTVHaVZhSGZRV1JVSnd3b09Tczh4UTEtakhRNDg5RzF1LVBaV2FFOVluMlloNk1tQlVwMUp5RDE4azgzcXVGR1o5VGhCVERhZ2hBR05SY3U2cFFrUkZlNjNJM0ln?oc=5",
+      "publisher": "Hypebae",
+      "feedName": "Radar Capilar & Hair Care (BR)",
+      "region": "BR",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-12-17T08:00:00.000Z"
+    },
+    {
       "id": "TCdPcsOpYWwgaG9tZW5hZ2",
       "title": "L'Oréal homenageia Jean Bousquet, fundador da Cacharel",
       "summary": "A L'Oréal prestou homenagem a Jean Bousquet, fundador da Cacharel, falecido em 11 de dezembro, aos 94 anos. O grupo destacou a visão de um estilista que ajudou a renovar os códigos da moda e da perfumaria, colocando a juventude e a emancipação feminina no c...",
@@ -376,6 +399,18 @@
       "category": "Mercado & Negócios",
       "verdeBrasilNote": "Radar Estratégico HPPC",
       "publishedAt": "2026-12-16T08:52:09.000Z"
+    },
+    {
+      "id": "TmF0YWwgYXF1ZWNlIG1lcm",
+      "title": "Natal aquece mercado de cosméticos e pressiona planejamento da indústria",
+      "summary": "panoramagocomunicacao.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTNWMkNhcnFETXZKaUVfU0pTdllfZ3NjczhydmR4Z2ZHU3VMSjJ5Wm9oekpvSkxwRjRBLUsybXFFR1Y3TVhFVzNPRGpNelhSVkRBZFhWZ083R2pZdnFIZThtdW53YmhyY0EwczRMbGE5d0FvN0tNY3VzbjA5QmNqUkVQUEZja25PUHgyaU05RHBjVzUwellCYnZDZ2FHdm1XTmRwb3lFXzJFd0w0ZXpJ?oc=5",
+      "publisher": "panoramagocomunicacao.com.br",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-16T08:00:00.000Z"
     },
     {
       "id": "4oCcUGVyZnVtZSBwb2RlIH",
@@ -402,16 +437,16 @@
       "publishedAt": "2026-12-14T20:46:00.000Z"
     },
     {
-      "id": "Q2ljbG8gQ29zbcOpdGljb3",
-      "title": "Ciclo Cosméticos apresenta opções de presentes infantis para o Natal",
-      "summary": "Para o Natal, a Ciclo Cosméticos reúne opções de perfumaria infantil para diferentes idades, com fragrâncias, personagens e embalagens lúdicas. Para bebês e crianças pequenas, as linhas Ciclo Mini Baby e Ciclo Mini oferecem deo colônias em latinhas colecion...",
-      "url": "https://www.brazilbeautynews.com/ciclo-cosmeticos-apresenta-opcoes-de-presentes,6163",
-      "publisher": "Brazil Beauty News",
-      "feedName": "Brazil Beauty News",
+      "id": "QmVsZXphIG1hc2N1bGluYS",
+      "title": "Beleza masculina sobe no Brasil, mas marcas para homem crescem só 3%",
+      "summary": "Cobertura publicada por TV Sim Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHhCa21NQVpDaHZGdWxzSkJqSkJQQ2FlUVhJeG5EZDhZV18yd2R0ZTN1NWpxaFB2cm9jUVNuSlNWNUdITHNBb0NJWElDaHN1RnQ5WW0zT0VWMHJZU25mUWZWd2RNemJVYmtwMUd4UTQ2bE5KVS12QWFjbWRvZk9nN3dQZ3c4bUtIem9NUVZ2X1VlM3RPWkRxR0VZZUstQ0twTm1Hd0l1X0otWl9jNXhZaGNVeDhHZzhpTnhtZXlELWNqb19KUjVSYUd3cw?oc=5",
+      "publisher": "TV Sim Brasil",
+      "feedName": "Radar HPPC Brasil (Google News)",
       "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-14T12:18:00.000Z"
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-12-14T08:00:00.000Z"
     },
     {
       "id": "TsOpdnJhIEJlYXV0eSBsZX",
@@ -450,18 +485,6 @@
       "publishedAt": "2026-12-09T20:00:17.000Z"
     },
     {
-      "id": "NCBDb3NtZXRpY3MgU3RvY2",
-      "title": "4 Cosmetics Stocks Worth Watching Amid Evolving Beauty Trends",
-      "summary": "Cobertura publicada por Nasdaq monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDQ0a0wtWFdPbEtqc2tVRWtZMWZXNzE5aEdub056dE9MMDdkR2x5b0RkLUcyU2lkYlVuekNZenZVaEJzMVY5ZjVTSmNmWUQzSlIxR3hmXzRHbDNfS2NUZWhQcEJORWY5QUFXYk40T19hWjVkZnlMaEtZdXRVZkZSSW1LSnhseGFOcWVjRl81c3duSTJ4a29fVw?oc=5",
-      "publisher": "Nasdaq",
-      "feedName": "Global Beauty & Hair Innovation",
-      "region": "GLOBAL",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "id": "UHJvaGFsbCBhbXBsaWEgbG",
       "title": "Prohall amplia linha Absolut e aposta em rotina completa de cuidados capilares",
       "summary": "Cobertura publicada por Portal Revista Kdea 360 monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
@@ -486,15 +509,27 @@
       "publishedAt": "2026-11-27T13:29:53.000Z"
     },
     {
+      "id": "QnJhc2lsIHNpbXBsaWZpY2",
+      "title": "Brasil simplifica exportação de cosméticos para América Latina",
+      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2dNZURtQnRlNlpqOXVPOU9OaHF3VWZLY0ZuRzcyVjQtNXZPLUpRT3B0VjdDSFdtdG9BUWhBSmhZRjE4SG9OUzBEWnBZaGk5b3psdW44dUVUOXlHTnFUYjJvQnRFUVJXbE9CNWhnRmRzYXBxUXJaSzNROGVnallwTjBreVMzV0M2X2h5X2h6X0xVV3h4U1dZc3N2QWJEUnlmalRWdF9VT2FBUTdaM1ByWng0WXNkZHFEWjhHcw?oc=5",
+      "publisher": "Agência Brasil",
+      "feedName": "Radar HPPC Brasil (Google News)",
+      "region": "BR",
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "id": "SW5ub3ZhdGlvbiByZXNoYX",
       "title": "Innovation reshaping global cosmetics industry",
-      "summary": "China Daily Global Edition",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcVJIWTJYNXB3Y2ItTWxQTV9KLVRYRG54Zmo3SjBuSlpGcGFyVGRqbFM0c2JJdFh6aXVvLU95YVZnOXZBeHJHSEp3TVk1ZUFKZzFHSE4yTnkxNFMyTVlpZ0xJTDBpX3A1Rk9FdDE2VnVrWVBYYXY2RGpCMFdSTW9vakRn?oc=5",
-      "publisher": "China Daily Global Edition",
+      "summary": "Cobertura publicada por China Daily monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByTmxuSlM3TFZpdlFKU3Z6WndRczl2UGxrUlB0S2dXdlRUbDkzVkNLejYtVkI4Sks4VjBKa3dEQzJuMGg4UlNjcEt4WVM5N2pOZkowaUhPRnZ3NThNNEVITHVRaE1PV0VPYXlfbzBtTDJCcExlcUduNEZKSGhOZw?oc=5",
+      "publisher": "China Daily",
       "feedName": "Global Beauty & Hair Innovation",
       "region": "GLOBAL",
-      "category": "Tendências & Conteúdo",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-10T08:00:00.000Z"
     },
     {
@@ -508,42 +543,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Conexão: Linha Cresce Cabelo / Scalp Care",
       "publishedAt": "2026-11-08T08:00:00.000Z"
-    },
-    {
-      "id": "SmVubmlmZXIgTGF3cmVuY2",
-      "title": "Jennifer Lawrence lança Mes°, marca de cuidados capilares de biodesign",
-      "summary": "Cobertura publicada por FashionNetwork Brasil monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWHdXdkZ3SXZSOVMteGYwenE2aGtwQXM4X2xtVUVZNHl2SGRSb2FaTW1vNy1pYVlQY0VMZ05hcXRtQWtYcUxBdWg2Y0tiVERjbFVVbV9KN0ZPUWRrSzE5S21JZDFqekRfRk5oQmNidGhJVE43NHljLXlJQWg2WW1TRTM2OTVDVnV4UHhxUGtxZ2tYR3k1WmRZaGRvLXdrYnlPZEc5dHFzUUJEcnA5NXl6SUVWeURSbDg?oc=5",
-      "publisher": "FashionNetwork Brasil",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-29T07:00:00.000Z"
-    },
-    {
-      "id": "SmVubmlmZXIgTGF3cmVuY2",
-      "title": "Jennifer Lawrence lança marca de cuidados capilares após três anos de desenvolvimento",
-      "summary": "Cobertura publicada por UOL monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUUdRa2JpOHZwbThiTElzTWQzTmNnRDQ2aG0wdE40S1lOMHBaRklzaHBWV3pXUVFOQXNyRFcwWGFOZklmOTZmVUZ6a2hKZGN0cVRoNWZ0cV90SEFzMGkycFlWb2RpUEp6V2xsX3JnVzR6QlZYcFhFQVFQVU1uV3YwOG92WExsc24yRk90aDAwVzlmRXdGVk5zZ0xUSHJFYlJ0SENoRzJXYjcxRm1iV2Q5NlpXZVMtUnNuVC1qbzU3Y2dtWUh0NjExYTNpc3JiMW1TdWF0aHEtaw?oc=5",
-      "publisher": "UOL",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
-      "publishedAt": "2026-10-28T07:00:00.000Z"
-    },
-    {
-      "id": "w5NsZW8gYmlmw6FzaWNvIG",
-      "title": "Óleo bifásico e spray de algas: Jennifer Lawrence lança a Mes°, marca de cuidados capilares",
-      "summary": "Cobertura publicada por FFW monitorada no radar Radar Capilar & Hair Care (BR). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHhEdjhhMFpQejNmRElkOUprSHp2QW91b19CYjcyNVZLRXVZcVVhZjVrZEEySkJkdEVHdWxzZHVwc3o4ZEJUdklnOHlCN3FNb05NOHc1bmJDQmgxNTktdEoxOHg2aDV5WWFSOGMwRnhuRXJ0YVlXZk9ZWFJJSk5fQnRLQ0lSUkdTMU1zWTEwUlMwMlJ4aEZGaGJCYTNGY1N4OWpIcXhRa3JXb2NNbU5SVTUtRDNMNy1pNXFISXF3OGlMUQ?oc=5",
-      "publisher": "FFW",
-      "feedName": "Radar Capilar & Hair Care (BR)",
-      "region": "BR",
-      "category": "Hair Care & Capilar",
-      "verdeBrasilNote": "Conexão: Óleos Capilares & Finalizadores",
-      "publishedAt": "2026-10-27T07:00:00.000Z"
     }
   ]
 }
