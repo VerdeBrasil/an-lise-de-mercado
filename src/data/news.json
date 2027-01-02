@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T17:47:42.174Z",
-  "totalCollected": 67,
+  "updatedAt": "2027-01-02T16:41:27.779Z",
+  "totalCollected": 68,
   "sources": [
     {
       "id": "cosmetic-innovation",
@@ -41,28 +41,16 @@
   ],
   "items": [
     {
-      "id": "QW52aXNhIHByb8OtYmUgY2",
-      "title": "Anvisa proíbe cosméticos e dispositivos médicos e suspende venda de protetores solares e repelentes",
-      "summary": "Cobertura publicada por Repórter PB monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVVB2U0w3b0lhR0hIUUhQU3R6d1RBdkpDYTQxTmxlbVhDYVFrdENNTm5ENnBTVjluY0lTNVlBQmdaS2tybzk2aFFaR3lEQ3N2d2I5WkhoaWhfSnF1bjJ5RkFpTF9JcGM2Mm03SU9xeVJWdW9fSC1VUzlrdXZSWklYMTEwM3AxUkRFSWkxSE13Y2JzWGJCY2NMMi1RYUh5WVdrc294SjlzRWFwZnM5a1lSdGktakRpWWpXVFJybS03X2FYLVg0WmpCNjEwSzBiSF9tRTJCWFNrcU5kUXhjSnA2RFhZMVZCSm12cUdWVTVORVp5TzY3YlBOUU1R?oc=5",
-      "publisher": "Repórter PB",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "id": "QSBDb3Ntb3Byb2Ygw41uZG",
+      "title": "A Cosmoprof Índia 2026 atrai 15.170 visitantes, um aumento de 36%",
+      "summary": "A sétima edição da Cosmoprof India, que aconteceu de 10 a 12 de dezembro de 2026 no Jio World Convention Center, em Mumbai, reuniu 400 empresas expositoras de cerca de vinte países. Números recordes O evento recebeu 15.170 visitantes, um aumento de 36% em r...",
+      "url": "https://www.brazilbeautynews.com/a-cosmoprof-india-2026-atrai-15-170-visitantes-um,6174",
+      "publisher": "Brazil Beauty News",
+      "feedName": "Brazil Beauty News",
       "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2027-01-01T04:22:00.000Z"
-    },
-    {
-      "id": "QW52aXNhIGRldGVybWluYS",
-      "title": "Anvisa determina recolhimento de seis cosméticos Grandha",
-      "summary": "Cobertura publicada por Portal Rondon monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdGdkM0VfaUIyRUp6TDlld0ZvSU44WFR3UkE5T2VQU0szcGRFV3NPbjlvWTVZY19lckdQckN0Z3I1RmNLZG1HMU9RamFyclVscVRyXzhtd0c4NjJRMnhoaXFLV0Jwd2xrTC00czRYOVhRQjAyMnFpV1p6N0NxNDNoVG13?oc=5",
-      "publisher": "Portal Rondon",
-      "feedName": "Regulação ANVISA & Sustentabilidade",
-      "region": "BR",
-      "category": "Sustentabilidade & Regulação",
-      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2027-01-01T00:13:54.000Z"
+      "category": "Mercado & Negócios",
+      "verdeBrasilNote": "Radar Estratégico HPPC",
+      "publishedAt": "2027-01-02T11:18:49.000Z"
     },
     {
       "id": "QW52aXNhIHByb8OtYmUgY2",
@@ -101,6 +89,18 @@
       "publishedAt": "2026-12-31T19:21:00.000Z"
     },
     {
+      "id": "QW52aXNhIHN1c3BlbmRlIH",
+      "title": "Anvisa suspende todos os cosméticos da Nutriminas, de Contagem",
+      "summary": "Cobertura publicada por TV Sim Brasil monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOY25PX0Vja3B0TXpsdXJfbUg1eG5vWmplQTE2bVRTZDdPcnYxV2hqdkttM0FYY0l4RUlGajFUN2Z2c2ZPeU1MYlA1Vko0ZTVaTUR6YmlaODlWeUJHenRGLVotajByU1JlYVBITWdMbXBvV1JUUFZEOWpmelNUdWJKYjhTWXI0UzhlbURjaGxCMEcza09mWnNmalRxbmY2dlNGcTdXYU9qdlJCb3lDZ0NVM1hiUVRiaGdYWVhBZ2liVl9qLWFoSWc?oc=5",
+      "publisher": "TV Sim Brasil",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-31T17:48:20.000Z"
+    },
+    {
       "id": "TGluY2FyZTogQkFTRiBhcG",
       "title": "Lincare: BASF aposta em ativo natural para cuidados pós-procedimentos a laser",
       "summary": "Na feira in-cosmetics Asia 2026, em Bangkok, a BASF apresentou o Lincare, um ingrediente ativo de origem natural desenvolvido para favorecer a recuperação da pele e potencializar os resultados rejuvenescedores de tratamentos a laser. Derivado de oligossacar...",
@@ -111,6 +111,18 @@
       "category": "Ativos, P&D & Ciência",
       "verdeBrasilNote": "Conexão: Ativos Naturais & Biodiversidade",
       "publishedAt": "2026-12-31T16:01:39.000Z"
+    },
+    {
+      "id": "QW52aXNhIHByb8OtYmUgdm",
+      "title": "Anvisa proíbe venda e uso de seis cosméticos por irregularidades sanitárias",
+      "summary": "Cobertura publicada por Midiamax monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZVdNNzdLZXo2eUVLcnlQRUN1bWFWWEdJU2ZsVGZUSUpQdUJwb2VyNDNWemJld3BwbGNhVUNvR0E1c0hpd1cyOG51aHVKVGgwUGJIZTNYREtIWnFvcHplaldmdG1HQWhLa182Tkk1Y2RORUxVenFMSUR2WTBHWnFRWkNhOGtDNWZDRFNmUHVMSk1LVWdMTHh3eTlHNEF2RGVDT0NLOFZhSUlEZw?oc=5",
+      "publisher": "Midiamax",
+      "feedName": "Regulação ANVISA & Sustentabilidade",
+      "region": "BR",
+      "category": "Sustentabilidade & Regulação",
+      "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
+      "publishedAt": "2026-12-31T15:11:00.000Z"
     },
     {
       "id": "QW52aXNhIGRldGVybWluYS",
@@ -269,16 +281,16 @@
       "publishedAt": "2026-12-21T16:13:29.000Z"
     },
     {
-      "id": "U2HDumRlIHBhcnRpY2lwYS",
-      "title": "Saúde participa do lançamento do Guia de Qualidade de Cosméticos",
+      "id": "Q29zbcOpdGljb3MgY29tIG",
+      "title": "Cosméticos com data de validade vencida podem prejudicar a pele",
       "summary": "Cobertura publicada por Agência Minas monitorada no radar Regulação ANVISA & Sustentabilidade. Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMWJoQnlnMWNBcGxseVRGUEhPQWlDUGd3TnpHX2FWaC1pd2syRFJZb0hVdmVYTXZydnlhVHlLdnNmaXZnSzdRVWhCY3ZGUkk4eVBFZmFiV1JiZnJCNDhDQjF2ZGRuWTgzX3kwaVhTTzNPUjJRRkJyRlJTSWtVNU1MdnUwUThvb25kVkJJcFVJLUxZbHcxRkhUR2JtcHEwQ1JlNmRjMjVtamMxLUxUamVzQkJyRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQTQ5SnVDSFRtRjJBVWREWDlkSTdXb1hkMU9RWDJqNnRyX0hOc2tmVWFNRTJDZVNaR2ZTc0tac0FKcU1vY1NMUzVMUy00R3lCTHlsdTlIbXAzb1p3QTFRbV84TW1rcUMtVDlsRW5LYTR6by1RM0xFZ3IzN3Zwb2kyX3N1RHp1SjQ3d0xEd1Q3VF9GcDlZRVZnLWdWR1JlUXBQNUFDNHRxUHFLLXotUWxTNUlB?oc=5",
       "publisher": "Agência Minas",
       "feedName": "Regulação ANVISA & Sustentabilidade",
       "region": "BR",
       "category": "Sustentabilidade & Regulação",
       "verdeBrasilNote": "Monitoramento: ANVISA & ESG",
-      "publishedAt": "2026-12-20T03:28:31.000Z"
+      "publishedAt": "2026-12-20T03:17:16.000Z"
     },
     {
       "id": "RXVkb3JhIFNpw6BnZSBsYW",
@@ -437,18 +449,6 @@
       "publishedAt": "2026-12-16T18:15:04.000Z"
     },
     {
-      "id": "TmFkaW5lIEdyYWYgKEVzdM",
-      "title": "Nadine Graf (Estée Lauder) é eleita vice-presidente da Cosmetics Europe",
-      "summary": "Nadine Graf, presidente da The Estée Lauder Companies para a Europa, Reino Unido e Irlanda e Mercados Emergentes, foi eleita vice-presidente da Cosmetics Europe, associação que representa a indústria europeia de cosméticos e cuidados pessoais. A nomeação oc...",
-      "url": "https://www.brazilbeautynews.com/nadine-graf-estee-lauder-e-eleita-vice-presidente,6164",
-      "publisher": "Brazil Beauty News",
-      "feedName": "Brazil Beauty News",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-12-16T08:52:09.000Z"
-    },
-    {
       "id": "TmF0YWwgYXF1ZWNlIG1lcm",
       "title": "Natal aquece mercado de cosméticos e pressiona planejamento da indústria",
       "summary": "panoramagocomunicacao.com.br",
@@ -497,6 +497,18 @@
       "publishedAt": "2026-12-09T20:00:17.000Z"
     },
     {
+      "id": "NCBDb3NtZXRpY3MgU3RvY2",
+      "title": "4 Cosmetics Stocks Worth Watching Amid Evolving Beauty Trends",
+      "summary": "Cobertura publicada por Nasdaq monitorada no radar Global Beauty & Hair Innovation. Clique para ler a matéria completa na fonte original.",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUDQ0a0wtWFdPbEtqc2tVRWtZMWZXNzE5aEdub056dE9MMDdkR2x5b0RkLUcyU2lkYlVuekNZenZVaEJzMVY5ZjVTSmNmWUQzSlIxR3hmXzRHbDNfS2NUZWhQcEJORWY5QUFXYk40T19hWjVkZnlMaEtZdXRVZkZSSW1LSnhseGFOcWVjRl81c3duSTJ4a29fVw?oc=5",
+      "publisher": "Nasdaq",
+      "feedName": "Global Beauty & Hair Innovation",
+      "region": "GLOBAL",
+      "category": "Hair Care & Capilar",
+      "verdeBrasilNote": "Foco Core: Cuidados Capilares",
+      "publishedAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
       "id": "UGVyZnVtYXJpYSBicmFzaW",
       "title": "Perfumaria brasileira ganha força e marcas nacionais apostam em lojas-conceito",
       "summary": "Cobertura publicada por Valor Econômico monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
@@ -531,18 +543,6 @@
       "category": "Hair Care & Capilar",
       "verdeBrasilNote": "Foco Core: Cuidados Capilares",
       "publishedAt": "2026-11-27T13:29:53.000Z"
-    },
-    {
-      "id": "QnJhc2lsIHNpbXBsaWZpY2",
-      "title": "Brasil simplifica exportação de cosméticos para América Latina",
-      "summary": "Cobertura publicada por Agência Brasil monitorada no radar Radar HPPC Brasil (Google News). Clique para ler a matéria completa na fonte original.",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2dNZURtQnRlNlpqOXVPOU9OaHF3VWZLY0ZuRzcyVjQtNXZPLUpRT3B0VjdDSFdtdG9BUWhBSmhZRjE4SG9OUzBEWnBZaGk5b3psdW44dUVUOXlHTnFUYjJvQnRFUVJXbE9CNWhnRmRzYXBxUXJaSzNROGVnallwTjBreVMzV0M2X2h5X2h6X0xVV3h4U1dZc3N2QWJEUnlmalRWdF9VT2FBUTdaM1ByWng0WXNkZHFEWjhHcw?oc=5",
-      "publisher": "Agência Brasil",
-      "feedName": "Radar HPPC Brasil (Google News)",
-      "region": "BR",
-      "category": "Mercado & Negócios",
-      "verdeBrasilNote": "Radar Estratégico HPPC",
-      "publishedAt": "2026-11-17T08:00:00.000Z"
     }
   ]
 }
